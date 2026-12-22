@@ -1,0 +1,189 @@
+{
+  "overview": {
+    "title": "Tổng quan kỳ thi VSTEP (Khung Năng lực Ngoại ngữ 6 bậc)",
+    "source": "21.10. B1 Vstep Introduction.pptx & Hướng dẫn thí sinh HUFI",
+    "definition": "VSTEP (Vietnamese Standardized Test of English Proficiency) là kỳ thi đánh giá năng lực tiếng Anh theo Khung Năng lực Ngoại ngữ 6 bậc dành cho Việt Nam.",
+    "whoShouldTake": [
+      "Sinh viên các trường Đại học, Cao đẳng yêu cầu chuẩn đầu ra Ngoại ngữ",
+      "Học viên chuẩn bị thi đầu vào hoặc đầu ra Thạc sĩ, Nghiên cứu sinh",
+      "Công chức Nhà nước chuẩn bị xét nâng ngạch, nâng hạng, chuyên viên",
+      "Giáo viên tiếng Anh các trường"
+    ],
+    "scoringRule": "Điểm bài thi là trung bình cộng của 4 kỹ năng (Listening, Reading, Writing, Speaking), tính trên thang điểm 10 và làm tròn đến 0.5.",
+    "levels": [
+      {"level": "B1 (Bậc 3)", "range": "4.0 – 5.5", "highlight": true},
+      {"level": "B2 (Bậc 4)", "range": "6.0 – 8.0", "highlight": false},
+      {"level": "C1 (Bậc 5)", "range": "8.5 – 10.0", "highlight": false}
+    ],
+    "structureTable": [
+      {"skill": "Listening (Nghe hiểu)", "time": "40 phút (gồm 5p chuyển đáp án)", "parts": "3 phần / 7 file nghe", "items": "35 câu trắc nghiệm (Part 1: 1-8, Part 2: 9-20, Part 3: 21-35)", "scoring": "Quy đổi thang 10"},
+      {"skill": "Reading (Đọc hiểu)", "time": "60 phút", "parts": "4 bài đọc (400–550 từ/bài)", "items": "40 câu trắc nghiệm (10 câu/bài)", "scoring": "40 câu → quy đổi thang 10"},
+      {"skill": "Writing (Viết)", "time": "60 phút", "parts": "2 tasks", "items": "Task 1: Thư/Email ≥ 120 từ (20p) • Task 2: Bài luận ≥ 250 từ (40p)", "scoring": "(Task 1 + Task 2 × 2) / 3"},
+      {"skill": "Speaking (Nói)", "time": "12 phút (gồm 2p chuẩn bị)", "parts": "3 phần", "items": "Part 1: 3p • Part 2: 4p (1p chuẩn bị + 3p nói) • Part 3: 5p (1p chuẩn bị + 4p nói)", "scoring": "Thang điểm 10"}
+    ]
+  },
+  "examDayRules": {
+    "title": "Quy trình & Quy chế ngày thi trực tuyến",
+    "source": "Huong dan thi sinh_thi danh gia nang luc ngoai ngu.docx",
+    "steps": [
+      {"step": "1. Điểm danh & Xác minh (trước giờ thi 30 phút)", "details": ["Đăng nhập Zoom trước 30 phút theo hướng dẫn cán bộ coi thi.", "Bật camera Zoom suốt quá trình thi, chuẩn bị CCCD để đối chiếu khuôn mặt."]},
+      {"step": "2. Chuẩn bị máy tính & đăng xuất ứng dụng", "details": ["Máy tính cần có camera, tai nghe (hoặc loa) và micro hoạt động tốt.", "Đăng xuất tất cả ứng dụng chạy nền trước khi vào hệ thống thi để tránh lỗi."]},
+      {"step": "3. Đăng nhập, chọn ca thi & chụp ảnh khuôn mặt", "details": ["Tạm tắt camera trong Zoom trước khi bấm chụp ảnh trên web thi, sau khi lưu ảnh thì bật lại camera Zoom.", "Kiểm tra kỹ Thông tin học viên (Họ tên, Ngày sinh, SBD, Phòng thi)."]},
+      {"step": "4. Kiểm tra Tai nghe & Micro (bắt buộc)", "details": ["Nhấn biểu tượng Loa để nghe đoạn âm thanh mẫu và kiểm tra phổ tín hiệu âm thanh.", "Nhấn biểu tượng Micro để ghi âm thử và kiểm tra phổ tín hiệu micro.", "Xác nhận xong thì tắt âm thanh (audio) của Zoom để tránh tiếng ồn cho thí sinh khác, sau đó đọc lưu ý và bấm 'Nhận đề'."]},
+      {"step": "5. Quy tắc thao tác trong lúc làm bài", "details": ["Nút 'Lưu bài' màu xám = đã lưu; màu xanh = có thay đổi chưa lưu → phải bấm Lưu bài sau mỗi part.", "Bấm 'Tiếp tục' để chuyển Part hoặc chuyển kỹ năng. Đã chuyển sang kỹ năng mới sẽ KHÔNG quay lại kỹ năng trước đó.", "Phần thi Nói: KHÔNG gõ bàn phím hoặc nhấn chuột — chỉ đeo tai nghe, làm theo hướng dẫn và nói vào Micro."]},
+      {"step": "6. Lưu ý kỷ luật phòng thi (rất quan trọng)", "details": ["Hệ thống yêu cầu chế độ toàn màn hình (Fullscreen). Thoát toàn màn hình sẽ bị lưu vết và xem là vi phạm quy chế.", "Không đóng trình duyệt hoặc ngắt kết nối mạng (hệ thống coi như bỏ thi).", "Phải chủ động bấm 'Nộp bài' sau khi hoàn tất bài thi; để hết giờ không tự nộp có thể bị coi là vi phạm quy chế."]}
+    ]
+  },
+  "listeningGuide": {
+    "title": "Cấu trúc & Chiến thuật Listening",
+    "parts": [
+      {"part": "Part 1 (Questions 1–8)", "desc": "8 thông báo/hướng dẫn ngắn. Mỗi đoạn 1 câu hỏi.", "tips": ["Đọc lướt câu hỏi và từ khóa trong 4 phương án A/B/C/D trước khi băng chạy.", "Chú ý câu hỏi mục đích (purpose), địa điểm (where), đối tượng (who) và con số/thời gian.", "Băng chỉ phát 1 LẦN DUY NHẤT."]},
+      {"part": "Part 2 (Questions 9–20)", "desc": "3 đoạn hội thoại (mỗi đoạn 4 câu hỏi).", "tips": ["Xác định vai trò 2 người nói (Man / Woman) và vấn đề chính ngay 2 câu đầu.", "Các câu hỏi thường đi theo trình tự hội thoại từ trên xuống dưới.", "Cẩn thận bẫy thông tin bị phủ định hoặc thay đổi kế hoạch ở cuối câu."]},
+      {"part": "Part 3 (Questions 21–35)", "desc": "3 bài giảng/nói chuyện học thuật hoặc phỏng vấn (mỗi bài 5 câu hỏi).", "tips": ["Gạch chân từ khóa câu hỏi chính (mainly about) và các từ chỉ thái độ (attitude) hoặc suy luận (inferred).", "Nghe kỹ các từ nối chuyển ý: However, Actually, First, The second difference, For example..."]}
+    ]
+  },
+  "readingGuide": {
+    "title": "6 Dạng câu hỏi & Chiến thuật Reading",
+    "source": "Reading skills.pptx",
+    "passageOrder": [
+      "Bài 1: Cuộc sống hàng ngày",
+      "Bài 2: Khoa học tự nhiên / Xã hội",
+      "Bài 3: Khoa học tự nhiên / Xã hội / Chuyên ngành",
+      "Bài 4: Chuyên ngành / Văn chương"
+    ],
+    "types": [
+      {
+        "name": "1. Detail Questions (Thông tin chi tiết — chiếm 40%–50%)",
+        "forms": ["According to paragraph X, ...?", "In which paragraph does the author mention...?", "All of the following ... EXCEPT..."],
+        "strategy": ["Xác định từ khóa (tên riêng, con số, từ dài, từ để hỏi).", "Scanning để khoanh vùng đoạn chứa từ khóa, đọc kỹ câu trước & câu sau câu chứa từ khóa.", "Phân tích từ đồng nghĩa / diễn đạt khác (paraphrase) để loại trừ đáp án sai hoặc thông tin không có trong bài."]
+      },
+      {
+        "name": "2. Main Idea Questions (Ý chính / Mục đích / Tiêu đề)",
+        "forms": ["What's the main idea of paragraph X?", "What is the purpose of this passage?", "Which of the following would be the best title?"],
+        "strategy": ["Đọc câu đầu và câu cuối của đoạn hoặc toàn bài; nếu 2 phần trái ý nhau, đọc sâu vào phần giữa.", "Loại trừ đáp án chỉ là chi tiết nhỏ, không được đề cập hoặc sai lệch với văn bản."]
+      },
+      {
+        "name": "3. Word-in-context (Từ đồng nghĩa & Từ quy chiếu)",
+        "forms": ["The word \"...\" is closest in meaning to...", "The word \"...\" in paragraph X refers to..."],
+        "strategy": ["Với từ vựng: đọc câu chứa từ và dò manh mối ngữ cảnh (tương phản, định nghĩa, liệt kê) để loại suy 3 đáp án sai.", "Với đại từ quy chiếu (it, they, which, that, those...): kiểm tra danh từ/mệnh đề phía trước phù hợp về số ít/nhiều và nghĩa."]
+      },
+      {
+        "name": "4. Inference Questions (Suy luận & Mục đích tác giả)",
+        "forms": ["Why does the author mention...?", "What can be inferred from paragraph X?", "Which conclusion can be drawn?"],
+        "strategy": ["Khoanh vùng thông tin và phân tích mối quan hệ nhân quả giữa các câu.", "Cẩn thận bẫy: thông tin ĐÚNG trong đời sống thực tế nhưng KHÔNG có cơ sở trong bài đọc là đáp án SAI."]
+      },
+      {
+        "name": "5. Text Completion (Điền câu vào 4 ô [A], [B], [C], [D])",
+        "forms": ["Look at the four squares that indicate where the following sentence can be added..."],
+        "strategy": ["Phân tích chủ ngữ (số ít/nhiều, đại từ he/she/it/they/this/these) trong câu cần chèn để tìm danh từ nối ngay trước đó.", "Phân tích từ nối: However/But (đối lập), Therefore/So (hệ quả), For example (ví dụ minh họa cho ý ngay trước)."]
+      },
+      {
+        "name": "6. Restatement (Diễn đạt lại câu được tô đậm)",
+        "forms": ["Which of the following best expresses the essential information in the highlighted sentence?"],
+        "strategy": ["Tìm ý cốt lõi (chủ-vị-mệnh đề quan hệ) của câu được tô sáng.", "Loại đáp án: (1) thêm thông tin ngoài câu, (2) trái ngược ý tác giả, hoặc (3) thiếu ý trọng tâm của câu."]
+      }
+    ],
+    "paraphraseTips": [
+      "Sử dụng từ đồng nghĩa / trái nghĩa phủ định",
+      "Thay từ khái quát bằng ví dụ cụ thể hoặc ngược lại",
+      "Thay đổi từ loại (danh từ ↔ động từ ↔ tính từ)",
+      "Đổi câu chủ động ↔ bị động hoặc đảo vị trí mệnh đề"
+    ]
+  },
+  "writingGuide": {
+    "title": "Chiến thuật, Cấu trúc & Tiêu chí Writing",
+    "source": "Writing skills.pptx",
+    "timePlanTask1": "Task 1 (20 phút • ≥ 120 từ • 1/3 điểm): 3-5p lập dàn ý & xác định 3 câu hỏi cần trả lời → 13p viết hoàn chỉnh → 2p rà soát chính tả & ngữ pháp.",
+    "letterStructure": [
+      "Lời chào: Dear + tên riêng,",
+      "Mở bài: Hỏi thăm sức khỏe hoặc xin lỗi vì hồi âm muộn",
+      "Thân bài: Trả lời ĐẦY ĐỦ từng câu hỏi/yêu cầu trong đề bài (nên tách đoạn rõ ràng)",
+      "Kết bài: Nêu lý do dừng bút, mong sớm gặp lại hoặc nhắc bạn viết thư lại",
+      "Kết thúc: Best wishes, / All the best, / See you soon,"
+    ],
+    "task1Openers": [
+      "I was glad to receive your letter/email and hear all your news.",
+      "Apologies for not writing for so long, but I've been really busy studying for my final examination.",
+      "I'm sorry for not writing to you earlier because I've been so busy with my work/studies.",
+      "It was very great to get your email and I'm thrilled to hear you..."
+    ],
+    "task1Closers": [
+      "I'm really looking forward to hearing from you / seeing you soon.",
+      "Hope to hear from you soon.",
+      "I have to get back to work/study now. Drop me a line soon.",
+      "Take care. / Bye for now."
+    ],
+    "task2Structure": [
+      "Introduction: Giới thiệu chung chủ đề + Paraphrase đề + Trả lời trực tiếp câu hỏi (thesis statement).",
+      "Main Body (2–3 đoạn): Mỗi đoạn trình bày 1 luận điểm lớn, kèm lý do giải thích và ví dụ cụ thể minh họa.",
+      "Conclusion: Tóm tắt lại các ý chính + Đưa ra nhận xét/quan điểm cá nhân."
+    ],
+    "essayTypes": [
+      "Discussion: Thảo luận ưu điểm và nhược điểm / cả 2 mặt của vấn đề",
+      "Opinion: Trình bày quan điểm đồng ý / không đồng ý",
+      "Problem – Solution: Trình bày vấn đề hệ quả và đề xuất giải pháp",
+      "Cause – Effect: Trình bày nguyên nhân và hệ quả"
+    ],
+    "rubric": [
+      {"criteria": "1. Task Fulfillment (Hoàn thành yêu cầu)", "desc": "Đạt đủ độ dài (≥120 từ Task 1 / ≥250 từ Task 2), nêu rõ mục đích bài viết, trả lời đủ tất cả các ý đề yêu cầu."},
+      {"criteria": "2. Organization (Tổ chức bài viết)", "desc": "Chia đoạn hợp lý, lập luận mạch lạc, sử dụng đa dạng phương tiện liên kết câu và đoạn."},
+      {"criteria": "3. Vocabulary (Từ vựng)", "desc": "Sử dụng dải từ rộng, cụm từ cố định (collocations), dùng đúng từ và đúng chính tả."},
+      {"criteria": "4. Grammar (Ngữ pháp)", "desc": "Kết hợp chính xác cả câu đơn và câu ghép/câu phức, ít lỗi ngữ pháp gây khó hiểu."}
+    ]
+  },
+  "speakingGuide": {
+    "title": "Chiến thuật, Mẫu câu & Tiêu chí Speaking",
+    "source": "21.10. Speaking skills.pptx",
+    "parts": [
+      {
+        "part": "Part 1: Social Interaction (3 phút)",
+        "desc": "2 chủ đề quen thuộc, mỗi chủ đề 3 câu hỏi.",
+        "tips": [
+          "Chọn chủ đề tự tin hơn (hoặc trả lời đủ cả 2 nếu kịp thời gian).",
+          "Không trả lời 1 câu cụt lủn — luôn mở rộng bằng giải thích lý do (because...) và ví dụ cụ thể (for example / when I was younger...).",
+          "Sử dụng từ nối tự nhiên (and, but, because, however, so, actually...)."
+        ],
+        "usefulPhrases": [
+          "When I was younger, I used to... But now, as a busy student/worker, I...",
+          "To be honest, I really enjoy... because...",
+          "In my country, ... is quite popular, especially..."
+        ]
+      },
+      {
+        "part": "Part 2: Solution Discussion (4 phút = 1p chuẩn bị + 3p nói)",
+        "desc": "1 tình huống với 3 lựa chọn/giải pháp. Chọn 1 phương án tốt nhất và giải thích tại sao không chọn 2 phương án còn lại.",
+        "tips": [
+          "Hãy chọn phương án bạn có NHIỀU Ý NHẤT (chứ không nhất thiết là phương án bạn thích nhất!).",
+          "Tìm 2 ưu điểm cho lựa chọn đã chọn + nhược điểm/so sánh với 2 lựa chọn còn lại.",
+          "Đi thẳng vào vấn đề, dùng chuẩn câu đơn & câu ghép, nói trôi chảy."
+        ],
+        "usefulPhrases": [
+          "Mở bài: I suppose I would choose A as the most suitable option. / Certainly, A would be the ultimate choice.",
+          "Nêu 2 lý do: There are two main reasons for my choice. Firstly, ... On top of that, ...",
+          "Phản biện 2 lựa chọn kia: Regarding B, it can't be denied that... However, in comparison with A, ... / Despite the plus points, C isn't the best choice since...",
+          "Kết bài: For all the reasons I mentioned above, I'm going to choose A as the best option."
+        ]
+      },
+      {
+        "part": "Part 3: Topic Development (5 phút = 1p chuẩn bị + 4p nói)",
+        "desc": "1 chủ đề kèm sơ đồ 3 ý cho sẵn + [Your own idea], sau đó trả lời 3 câu hỏi mở rộng.",
+        "tips": [
+          "1 phút chuẩn bị: tìm từ đồng nghĩa để diễn đạt lại câu chủ đề (paraphrase), gạch đầu dòng ví dụ minh họa cho 3 ý cho sẵn và 1 ý tự nghĩ.",
+          "Cấu trúc nói: Giới thiệu chủ đề → Lần lượt phân tích từng nhánh ý + ví dụ → Tóm tắt lại chủ đề → Trả lời các câu hỏi phụ."
+        ],
+        "usefulPhrases": [
+          "Mở bài: Nowadays, [Topic] has become an increasingly important issue. Today I would like to share my thoughts on this topic.",
+          "Phát triển ý: First of all, it cannot be denied that [Node 1]... For example, ... Secondly, [Node 2]... Another key point is [Node 3]... In addition, from my own perspective, [Own idea]...",
+          "Kết bài: In conclusion, for all the reasons mentioned above, [Restate topic]."
+        ]
+      }
+    ],
+    "criteria": [
+      {"name": "Ngữ pháp (Grammar)", "b1": "Sử dụng chính xác các dạng câu đơn thường dùng trong tình huống quen thuộc; có nỗ lực dùng câu phức tạp."},
+      {"name": "Từ vựng (Vocabulary)", "b1": "Sử dụng được từ vựng thuộc chủ đề quen thuộc; có nỗ lực diễn đạt các chủ đề phức tạp hơn."},
+      {"name": "Phát âm (Pronunciation)", "b1": "Phát âm rõ ràng, dễ hiểu những từ, cụm từ và biết nhấn trọng âm từ."},
+      {"name": "Độ lưu loát (Fluency)", "b1": "Diễn đạt trôi chảy những ý đơn giản; có thể chậm khi diễn đạt ý phức tạp hoặc tự sửa lỗi."},
+      {"name": "Bố cục nội dung (Discourse)", "b1": "Trả lời phù hợp câu hỏi, phát triển ý dưới dạng liệt kê/mở rộng và biết dùng từ nối cơ bản (and, or, but, because, so...)."}
+    ]
+  }
+}

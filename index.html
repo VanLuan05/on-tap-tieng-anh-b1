@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VSTEP B1 Studio — Hệ thống Luyện thi & Thi thử Tiếng Anh B1</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315803d'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='sans-serif' font-weight='700' font-size='28' fill='white'%3EB1%3C/text%3E%3C/svg%3E" />
+  <meta name="description" content="Trang web ôn tập và thi thử tiếng Anh B1 VSTEP đầy đủ 4 kỹ năng Nghe, Nói, Đọc, Viết chuẩn cấu trúc và quy chế phòng thi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <header id="app-header" class="top-nav">
+    <div class="nav-inner">
+      <button class="brand" data-nav="home" type="button">
+        <span class="brand-badge">B1</span>
+        <span class="brand-text">
+          <strong>VSTEP B1 Studio</strong>
+          <small>Ôn luyện 4 kỹ năng chuẩn cấu trúc thi</small>
+        </span>
+      </button>
+
+      <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-label="Mở menu">
+        ☰
+      </button>
+
+      <nav id="main-nav" class="nav-links" aria-label="Điều hướng chính">
+        <button class="nav-btn active" data-nav="home" type="button">Tổng quan</button>
+        <button class="nav-btn" data-nav="listening" type="button">Nghe</button>
+        <button class="nav-btn" data-nav="reading" type="button">Đọc</button>
+        <button class="nav-btn" data-nav="writing" type="button">Viết</button>
+        <button class="nav-btn" data-nav="speaking" type="button">Nói</button>
+        <button class="nav-btn nav-btn-accent" data-nav="mock" type="button">Phòng thi thử</button>
+        <button class="nav-btn" data-nav="handbook" type="button">Cẩm nang</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app-main" class="app-main">
+    <div class="loading-box">
+      <div class="spinner"></div>
+      <p>Đang tải kho đề luyện thi VSTEP B1...</p>
+    </div>
+  </main>
+
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
