@@ -152,3 +152,24 @@ export class MicStudio {
     }
   }
 }
+
+export function stopSpeech() {
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.cancel();
+  }
+}
+
+export function speakEnglish(text, rate = 0.95, onEnd = null) {
+  if (!('speechSynthesis' in window)) return false;
+  window.speechSynthesis.cancel();
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = 'en-US';
+  utter.rate = rate;
+  const voices = window.speechSynthesis.getVoices();
+  const preferred = voices.find(v => /en[-_](US|GB)/i.test(v.lang) && /natural|google|zira|david|aria|jenny/i.test(v.name))
+    || voices.find(v => /^en/i.test(v.lang));
+  if (preferred) utter.voice = preferred;
+  if (onEnd) utter.onend = onEnd;
+  window.speechSynthesis.speak(utter);
+  return true;
+}

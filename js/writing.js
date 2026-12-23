@@ -1,7 +1,7 @@
 import { analyzeWritingText, calcWritingScore, countWords, escapeHtml, formatTime, saveState, showToast } from './state.js';
 
 export function renderWritingView(root, ctx) {
-  const { data, extraData, handbookData, state } = ctx;
+  const { data, extraData, handbookData, state, navigate } = ctx;
   let mode = 'collections'; // 'collections' | 'extras'
   let testId = ctx.params?.testId || 1;
   let taskKey = 'task1'; // 'task1' | 'task2'
@@ -170,24 +170,34 @@ export function renderWritingView(root, ctx) {
 
           ${showAnalysis ? `
             <div class="card-subtle" style="margin-top:14px;">
-              <strong style="color:var(--green-800);">Kiểm tra tự động theo 4 tiêu chí Writing:</strong>
+              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+                <strong style="color:var(--green-800);">Đánh giá tự động &amp; Mức sẵn sàng 6+:</strong>
+                <span class="badge">${escapeHtml(analysis.estTier)}</span>
+              </div>
+              <div class="meter-track"><div class="meter-fill" style="width:${Math.round((analysis.b2ScorePts / 6) * 100)}%"></div></div>
               <div class="grid-2" style="margin-top:10px;gap:10px;">
                 <div class="card" style="padding:12px;">
-                  <div class="small muted">Độ dài (Task Fulfillment)</div>
-                  <strong style="color:${analysis.meetsMinWords ? 'var(--green-700)' : 'var(--warn)'};">${analysis.words} từ ${analysis.meetsMinWords ? '(Đạt chuẩn)' : `(Thiếu ${minW - analysis.words} từ)`}</strong>
+                  <div class="small muted">Độ dài (Mục tiêu 6+: ≥ ${analysis.target6Words} từ)</div>
+                  <strong style="color:${analysis.meets6PlusWords ? 'var(--green-700)' : (analysis.meetsMinWords ? 'var(--text)' : 'var(--warn)')};">
+                    ${analysis.words} từ ${analysis.meets6PlusWords ? '(Đạt mức 6+)' : (analysis.meetsMinWords ? `(Đạt tối thiểu ${minW})` : `(Thiếu ${minW - analysis.words} từ)`)}
+                  </strong>
                 </div>
                 <div class="card" style="padding:12px;">
                   <div class="small muted">Bố cục đoạn văn (Organization)</div>
                   <strong>${analysis.paragraphs} đoạn • ${analysis.sentences} câu</strong>
                 </div>
                 <div class="card" style="padding:12px;">
-                  <div class="small muted">Độ đa dạng từ vựng</div>
-                  <strong>${analysis.uniqueRatio}% từ khác nhau</strong>
+                  <div class="small muted">Cấu trúc câu phức &amp; Đa dạng từ</div>
+                  <strong>${analysis.complexSignals.length} dấu hiệu câu phức • ${analysis.uniqueRatio}% từ mới</strong>
+                  <div class="small muted">${analysis.complexSignals.length ? analysis.complexSignals.join(', ') : 'Gợi ý: thêm although, whereas, which, so that...'}</div>
                 </div>
                 <div class="card" style="padding:12px;">
-                  <div class="small muted">Từ nối đã phát hiện (${analysis.usedLinkers.length})</div>
-                  <div class="small">${analysis.usedLinkers.length ? analysis.usedLinkers.map(w => `<code>${escapeHtml(w)}</code>`).join(', ') : 'Chưa thấy từ nối phổ biến (firstly, however, therefore...)'}</div>
+                  <div class="small muted">Từ nối (${analysis.usedLinkers.length}) &amp; Từ vựng B2 (${analysis.b2VocabHits.length})</div>
+                  <div class="small">${analysis.usedLinkers.length ? analysis.usedLinkers.map(w => `<code>${escapeHtml(w)}</code>`).join(', ') : 'Chưa thấy từ nối phổ biến'}</div>
                 </div>
+              </div>
+              <div style="margin-top:10px;text-align:right;">
+                <button id="w-jump-clinic" class="btn btn-xs btn-soft" type="button">Mở phòng luyện nâng cấp câu Band 4 → 6+ →</button>
               </div>
             </div>
           ` : ''}
@@ -343,6 +353,10 @@ export function renderWritingView(root, ctx) {
     root.querySelector('#w-tpl-btn').onclick = () => { showTemplates = !showTemplates; render(); };
     root.querySelector('#w-model-btn').onclick = () => { showModel = !showModel; render(); };
     root.querySelector('#w-analyze-btn').onclick = () => { showAnalysis = !showAnalysis; render(); };
+    const jumpClinic = root.querySelector('#w-jump-clinic');
+    if (jumpClinic) {
+      jumpClinic.onclick = () => navigate('boost6', { tab: 'ws-boost', wTask: taskKey });
+    }
 
     root.querySelectorAll('[data-ck]').forEach(cb => {
       cb.onchange = () => { checkedItems[cb.dataset.ck] = cb.checked; };

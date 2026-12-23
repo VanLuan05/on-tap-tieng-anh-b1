@@ -190,6 +190,12 @@ export function renderReadingView(root, ctx) {
                     `;
                   }).join('')}
                 </div>
+                ${submitted && q.explainVi ? `
+                  <div class="explain-box">
+                    <strong>Giải thích (${escapeHtml(q.type)}):</strong> ${escapeHtml(q.explainVi)}
+                    ${q.evidence ? `<div class="explain-quote">“${escapeHtml(q.evidence)}”</div>` : ''}
+                  </div>
+                ` : ''}
               </div>
             `;
           }).join('')}
@@ -442,7 +448,11 @@ export function renderReadingView(root, ctx) {
           const u = answers[q.q] || null;
           const key = `R-${testId}-${q.q}`;
           state.stats.wrongQuestions = state.stats.wrongQuestions.filter(w => w.key !== key);
-          if (u !== q.answer) {
+          if (!state.stats.readingTypeStats[q.type]) state.stats.readingTypeStats[q.type] = { ok: 0, total: 0 };
+          state.stats.readingTypeStats[q.type].total++;
+          if (u === q.answer) {
+            state.stats.readingTypeStats[q.type].ok++;
+          } else {
             state.stats.wrongQuestions.unshift({
               key, skill: 'Reading', testId, q: q.q,
               stem: q.stem, userAns: u || 'Bỏ trống', correctAns: `${q.answer}. ${q.options[q.answer]}`

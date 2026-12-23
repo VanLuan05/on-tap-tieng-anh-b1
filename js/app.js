@@ -1,3 +1,5 @@
+import { stopSpeech } from './audio.js';
+import { renderBoost6View } from './boost6plus.js';
 import { renderHandbookView } from './handbook.js';
 import { renderListeningView } from './listening.js';
 import { renderMockExamView } from './mock_exam.js';
@@ -23,6 +25,7 @@ const mobileBtn = document.getElementById('mobile-menu-btn');
 let appData = null;
 let extraData = null;
 let handbookData = null;
+let boostData = null;
 let state = loadState();
 let currentCleanup = null;
 let currentRoute = 'home';
@@ -48,25 +51,27 @@ function navigate(route, params = {}) {
     try { currentCleanup(); } catch {}
     currentCleanup = null;
   }
+  stopSpeech();
   setExamMode(false);
   currentRoute = route;
   updateNavActive(route);
   navEl.classList.remove('open');
   window.scrollTo({ top: 0, behavior: 'instant' });
 
-  const ctx = { data: appData, extraData, handbookData, state, params, navigate, setExamMode };
+  const ctx = { data: appData, extraData, handbookData, boostData, state, params, navigate, setExamMode };
 
   if (route === 'home') currentCleanup = renderHomeView(mainEl, ctx);
   else if (route === 'listening') currentCleanup = renderListeningView(mainEl, ctx);
   else if (route === 'reading') currentCleanup = renderReadingView(mainEl, ctx);
   else if (route === 'writing') currentCleanup = renderWritingView(mainEl, ctx);
   else if (route === 'speaking') currentCleanup = renderSpeakingView(mainEl, ctx);
+  else if (route === 'boost6') currentCleanup = renderBoost6View(mainEl, ctx);
   else if (route === 'mock') currentCleanup = renderMockExamView(mainEl, ctx);
   else if (route === 'handbook') currentCleanup = renderHandbookView(mainEl, ctx);
 }
 
 function renderHomeView(root, ctx) {
-  const { data, state } = ctx;
+  const { data, state, boostData } = ctx;
 
   // Countdown calculation
   let daysLeftText = 'Chưa đặt ngày thi';
@@ -90,6 +95,11 @@ function renderHomeView(root, ctx) {
 
   const wrongCount = state.stats.wrongQuestions.length;
   const draftCount = Object.values(state.stats.writingDrafts).filter(d => (d?.text || '').trim().length > 0).length;
+  const targetScore = state.profile.targetScore || 6.5;
+  const masteredVocabCount = (state.stats.masteredVocab || []).length;
+  const totalVocabCount = boostData?.vocabCards?.length || 76;
+  const dictationDoneCount = Object.keys(state.stats.dictationScores || {}).length;
+  const dictationTotalCount = boostData?.dictationClips?.length || 12;
 
   function calcSim() {
     const l = rawToVstepScore(simL, 35);
@@ -112,6 +122,7 @@ function renderHomeView(root, ctx) {
         </p>
         <div class="hero-actions">
           <button id="h-start-mock" class="btn btn-primary" type="button">Vào Phòng thi thử ngay →</button>
+          <button id="h-open-boost6" class="btn btn-soft" type="button">Luyện mục tiêu 6+ (B2)</button>
           <button id="h-open-handbook" class="btn btn-soft" type="button">Xem Quy chế &amp; Chiến thuật</button>
         </div>
       </div>
@@ -177,6 +188,27 @@ function renderHomeView(root, ctx) {
         <div style="display:flex;justify-content:space-between;align-items:center;">
           <span class="small muted">14+ chủ đề</span>
           <button class="btn btn-sm btn-soft" data-go="speaking" type="button">Luyện Nói</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-bottom:22px;background:var(--green-50);border-color:var(--green-200);">
+      <div class="section-header" style="margin-bottom:8px;">
+        <div>
+          <span class="badge" style="margin-bottom:6px;">Bứt phá điểm 6.0 – 7.0 (Chuẩn B2)</span>
+          <h2 style="font-size:18px;">Trung tâm Ôn thi Bám sát Đề thật 6+</h2>
+          <p class="small muted" style="margin:4px 0 0;">
+            Mục tiêu hiện tại: <strong>${targetScore}/10</strong> •
+            Từ vựng &amp; Paraphrase đã thuộc: <strong>${masteredVocabCount}/${totalVocabCount}</strong> •
+            Chép chính tả Nghe: <strong>${dictationDoneCount}/${dictationTotalCount}</strong> •
+            Câu sai cần làm lại: <strong>${wrongCount}</strong>
+          </p>
+        </div>
+        <div class="pill-group">
+          <button id="h-go-boost6" class="btn btn-sm btn-primary" type="button">Mở Luyện 6+ (B2)</button>
+          <button id="h-go-boost6-reading" class="btn btn-sm" type="button">Luyện câu Reading khó</button>
+          <button id="h-go-boost6-vocab" class="btn btn-sm" type="button">Flashcard Paraphrase</button>
+          <button id="h-go-boost6-mistakes" class="btn btn-sm" type="button">Ôn lại câu sai (${wrongCount})</button>
         </div>
       </div>
     </section>
@@ -284,7 +316,12 @@ function renderHomeView(root, ctx) {
   `;
 
   root.querySelector('#h-start-mock').onclick = () => navigate('mock');
+  root.querySelector('#h-open-boost6').onclick = () => navigate('boost6');
   root.querySelector('#h-open-handbook').onclick = () => navigate('handbook');
+  root.querySelector('#h-go-boost6').onclick = () => navigate('boost6');
+  root.querySelector('#h-go-boost6-reading').onclick = () => navigate('boost6', { tab: 'hard-reading' });
+  root.querySelector('#h-go-boost6-vocab').onclick = () => navigate('boost6', { tab: 'vocab' });
+  root.querySelector('#h-go-boost6-mistakes').onclick = () => navigate('boost6', { tab: 'planner' });
   root.querySelector('#h-exam-date').onchange = (e) => {
     state.profile.examDate = e.target.value;
     saveState(state);
@@ -339,13 +376,14 @@ function renderHomeView(root, ctx) {
 
 async function boot() {
   try {
-    const [vRes, eRes, hRes] = await Promise.all([
+    const [vRes, eRes, hRes, bRes] = await Promise.all([
       fetch('./data/vstep_data.json'),
       fetch('./data/extra_data.json'),
-      fetch('./data/handbook_data.json')
+      fetch('./data/handbook_data.json'),
+      fetch('./data/boost6_data.json')
     ]);
-    if (!vRes.ok || !eRes.ok || !hRes.ok) throw new Error('Không tải được dữ liệu đề thi.');
-    [appData, extraData, handbookData] = await Promise.all([vRes.json(), eRes.json(), hRes.json()]);
+    if (!vRes.ok || !eRes.ok || !hRes.ok || !bRes.ok) throw new Error('Không tải được dữ liệu đề thi.');
+    [appData, extraData, handbookData, boostData] = await Promise.all([vRes.json(), eRes.json(), hRes.json(), bRes.json()]);
 
     document.querySelectorAll('[data-nav]').forEach(btn => {
       btn.onclick = () => navigate(btn.dataset.nav);

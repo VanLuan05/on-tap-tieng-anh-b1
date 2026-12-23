@@ -4,7 +4,8 @@ const defaultState = {
   profile: {
     name: 'Thí sinh VSTEP B1',
     sbd: 'B1.001',
-    examDate: ''
+    examDate: '',
+    targetScore: 6.5
   },
   stats: {
     listeningAttempts: [],
@@ -12,7 +13,10 @@ const defaultState = {
     writingDrafts: {},
     speakingSelfScores: {},
     mockExams: [],
-    wrongQuestions: [] // { key, skill, testId, q, stem, userAns, correctAns }
+    wrongQuestions: [], // { key, skill, testId, q, stem, userAns, correctAns }
+    masteredVocab: [],
+    dictationScores: {},
+    readingTypeStats: {}
   },
   prefs: {
     readingFontSize: 15.5,
@@ -37,7 +41,10 @@ export function loadState() {
         writingDrafts: parsed.stats?.writingDrafts || {},
         speakingSelfScores: parsed.stats?.speakingSelfScores || {},
         mockExams: parsed.stats?.mockExams || [],
-        wrongQuestions: parsed.stats?.wrongQuestions || []
+        wrongQuestions: parsed.stats?.wrongQuestions || [],
+        masteredVocab: parsed.stats?.masteredVocab || [],
+        dictationScores: parsed.stats?.dictationScores || {},
+        readingTypeStats: parsed.stats?.readingTypeStats || {}
       },
       prefs: { ...defaultState.prefs, ...(parsed.prefs || {}) }
     };
@@ -86,11 +93,22 @@ export function countWords(text) {
 }
 
 const LINKING_WORDS = [
-  'firstly', 'secondly', 'finally', 'to begin with', 'in addition', 'moreover',
+  'firstly', 'secondly', 'finally', 'to begin with', 'first and foremost', 'in addition', 'moreover',
   'furthermore', 'on top of that', 'however', 'nevertheless', 'on the other hand',
-  'in contrast', 'despite', 'although', 'because', 'therefore', 'as a result',
-  'consequently', 'thus', 'for example', 'for instance', 'in conclusion',
-  'to sum up', 'all things considered', 'all in all', 'personally', 'in my opinion'
+  'in contrast', 'despite', 'although', 'even though', 'whereas', 'while', 'because', 'since',
+  'therefore', 'as a result', 'consequently', 'thus', 'for example', 'for instance',
+  'in conclusion', 'to sum up', 'all things considered', 'all in all', 'personally', 'in my opinion'
+];
+
+const COMPLEX_MARKERS = [
+  'although', 'even though', 'despite', 'whereas', 'while', 'which', 'whose', 'whereby',
+  'unless', 'provided that', 'not only', 'in order to', 'so that', 'it is crucial', 'cannot be denied'
+];
+
+const B2_VOCAB_MARKERS = [
+  'alleviate', 'mitigate', 'detrimental', 'indispensable', 'drawback', 'feasible', 'crucial',
+  'significant', 'significantly', 'excessive', 'hectic', 'consequently', 'furthermore',
+  'nevertheless', 'vulnerable', 'awareness', 'regulate', 'regulations', 'congestion', 'sustainable'
 ];
 
 export function analyzeWritingText(text, minWords) {
@@ -101,17 +119,36 @@ export function analyzeWritingText(text, minWords) {
     const rx = new RegExp(`\\b${lw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i');
     return rx.test(low);
   });
+  const complexSignals = COMPLEX_MARKERS.filter(m => new RegExp(`\\b${m.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i').test(low));
+  const b2VocabHits = B2_VOCAB_MARKERS.filter(m => new RegExp(`\\b${m}\\b`, 'i').test(low));
   const tokens = (low.match(/[a-z']+/g) || []);
   const uniqueRatio = tokens.length ? Math.round((new Set(tokens).size / tokens.length) * 100) : 0;
   const sentences = (text || '').split(/[.!?]+/).map(s => s.trim()).filter(Boolean).length;
+  const target6Words = minWords <= 120 ? 150 : 280;
+
+  let b2ScorePts = 0;
+  if (words >= target6Words) b2ScorePts += 2;
+  else if (words >= minWords) b2ScorePts += 1;
+  if (paras.length >= (minWords <= 120 ? 3 : 4)) b2ScorePts += 1;
+  if (usedLinkers.length >= 4) b2ScorePts += 1;
+  if (complexSignals.length >= 2) b2ScorePts += 1;
+  if (b2VocabHits.length >= 2 || uniqueRatio >= 55) b2ScorePts += 1;
+
+  const estTier = b2ScorePts >= 5 ? 'Đạt chuẩn 6.5–7.0+' : (b2ScorePts >= 3 ? 'Đạt ngưỡng 5.5–6.0 (Cần thêm câu phức)' : 'Mức B1 cơ bản (< 5.5)');
 
   return {
     words,
     meetsMinWords: words >= minWords,
+    meets6PlusWords: words >= target6Words,
+    target6Words,
     paragraphs: paras.length,
     sentences,
     usedLinkers,
-    uniqueRatio
+    complexSignals,
+    b2VocabHits,
+    uniqueRatio,
+    b2ScorePts,
+    estTier
   };
 }
 

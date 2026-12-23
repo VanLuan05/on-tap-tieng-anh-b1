@@ -953,3 +953,97 @@ canvas.waveform {
   .mindmap-grid { grid-template-columns: 1fr; grid-template-rows: auto; }
   .mm-top, .mm-left, .mm-mid, .mm-right, .mm-bottom { grid-column: 1; grid-row: auto; }
 }
+
+/* 6+ (B2) Boosters & Evidence Boxes */
+.nav-btn-boost {
+  border-color: var(--border-strong);
+  background: var(--green-50);
+  color: var(--green-800);
+  font-weight: 600;
+}
+.nav-btn-boost.active {
+  background: var(--green-700);
+  border-color: var(--green-700);
+  color: #fff;
+}
+
+.explain-box {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--green-50);
+  border-left: 3px solid var(--green-600);
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+
+.explain-quote {
+  margin-top: 5px;
+  padding: 6px 9px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-style: italic;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.flashcard {
+  background: #ffffff;
+  border: 2px solid var(--border-strong);
+  border-radius: 16px;
+  padding: 28px 24px;
+  text-align: center;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.flashcard:hover { border-color: var(--green-600); transform: translateY(-2px); }
+.flashcard-word { font-size: 28px; font-weight: 700; color: var(--green-800); }
+
+.dic-passage {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+  line-height: 2.1;
+  font-size: 15.5px;
+}
+
+.dic-blank {
+  display: inline-block;
+  width: 126px;
+  padding: 2px 8px;
+  margin: 0 3px;
+  border: 1.5px solid var(--border-strong);
+  border-radius: 6px;
+  background: var(--green-50);
+  color: var(--text);
+  font-weight: 600;
+  font-size: 14px;
+  text-align: center;
+  outline: none;
+}
+.dic-blank:focus { border-color: var(--green-700); background: #fff; }
+.dic-blank.ok { border-color: var(--green-700); background: var(--green-100); color: var(--green-800); }
+.dic-blank.err { border-color: var(--danger); background: var(--danger-bg); color: var(--danger); }
+
+.meter-track {
+  width: 100%;
+  height: 10px;
+  background: #e5efe9;
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 6px 0;
+}
+.meter-fill {
+  height: 100%;
+  background: var(--green-600);
+  transition: width 0.25s ease;
+}

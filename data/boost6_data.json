@@ -1,0 +1,1858 @@
+{
+  "vocabCards": [
+    {
+      "id": "v-c1-q2",
+      "word": "a resonant hoot",
+      "synonym": "a sound",
+      "meaningVi": "tiếng kêu vang",
+      "synVi": "một âm thanh vang",
+      "source": "Đề 1 • Passage 1 (Câu 2)",
+      "category": "Từ vựng đề thi thật",
+      "example": "In January and February, or as 'late as March in the North, the male calls to the female with a resonant hoot.",
+      "distractors": [
+        "an instrument",
+        "a movement",
+        "an offering of food"
+      ]
+    },
+    {
+      "id": "v-c1-q10",
+      "word": "weary of",
+      "synonym": "tire of",
+      "meaningVi": "mệt mỏi / chán ngán với",
+      "synVi": "chán nản, kiệt sức vì",
+      "source": "Đề 1 • Passage 1 (Câu 10)",
+      "category": "Từ vựng đề thi thật",
+      "example": "The parent birds weary of family life by November and drive the young owls away to establish hunting ranges of their own.",
+      "distractors": [
+        "become sad about",
+        "support",
+        "are attracted to"
+      ]
+    },
+    {
+      "id": "v-c1-q13",
+      "word": "jump-off point",
+      "synonym": "a point of departure",
+      "meaningVi": "điểm xuất phát",
+      "synVi": "nơi khởi hành",
+      "source": "Đề 1 • Passage 2 (Câu 13)",
+      "category": "Từ vựng đề thi thật",
+      "example": "In the early 1800s, to reach the jump-off point for the West, a family from the East of the United States could either buy steamboat passage to Missouri for themselves, their wagons, and their livestock or - as happened more oftensimply pile everything into a wagon, hitch up a team, and begin their overland trek right in tieir front yard.",
+      "distractors": [
+        "a bridge across a river",
+        "a gathering place",
+        "a trading post"
+      ]
+    },
+    {
+      "id": "v-c1-q15",
+      "word": "preeminent",
+      "synonym": "superior",
+      "meaningVi": "nổi bật nhất, hàng đầu",
+      "synVi": "vượt trội, ưu tú",
+      "source": "Đề 1 • Passage 2 (Câu 15)",
+      "category": "Từ vựng đề thi thật",
+      "example": "For outfitting purposes, the town of Independence had been preeminent ever since 1827, but the rising momentum of pioneer emigration had produced some rival jump-off points.",
+      "distractors": [
+        "oldest",
+        "most easily reached",
+        "closest"
+      ]
+    },
+    {
+      "id": "v-c1-q17",
+      "word": "neophyte",
+      "synonym": "inexperienced",
+      "meaningVi": "người mới bắt đầu",
+      "synVi": "người chưa có kinh nghiệm",
+      "source": "Đề 1 • Passage 2 (Câu 17)",
+      "category": "Từ vựng đề thi thật",
+      "example": "Then, in one river town or another, the neophyte emigants would pause to lay in provisions.",
+      "distractors": [
+        "eager",
+        "courageous",
+        "prosperous"
+      ]
+    },
+    {
+      "id": "v-c1-q19",
+      "word": "striking",
+      "synonym": "departing",
+      "meaningVi": "khởi hành / tiến vào",
+      "synVi": "lên đường (trong ngữ cảnh di chuyển)",
+      "source": "Đề 1 • Passage 2 (Câu 19)",
+      "category": "Từ vựng đề thi thật",
+      "example": "Joe before striking overland.",
+      "distractors": [
+        "hitting",
+        "orienting",
+        "marking"
+      ]
+    },
+    {
+      "id": "v-c1-q22",
+      "word": "factions",
+      "synonym": "cliques",
+      "meaningVi": "phe phái, nhóm lợi ích",
+      "synVi": "nhóm nhỏ tách biệt",
+      "source": "Đề 1 • Passage 3 (Câu 22)",
+      "category": "Từ vựng đề thi thật",
+      "example": "The tale has been retold by countless historians and attributed to just as many different factions and rulers, not to profile this landmark of education, but as a tool for political slander.",
+      "distractors": [
+        "sections",
+        "insubordinates",
+        "conspiracies"
+      ]
+    },
+    {
+      "id": "v-c1-q27",
+      "word": "overstatement",
+      "synonym": "exaggeration",
+      "meaningVi": "sự nói quá",
+      "synVi": "sự phóng đại",
+      "source": "Đề 1 • Passage 3 (Câu 27)",
+      "category": "Từ vựng đề thi thật",
+      "example": "At its peak, it is estimated about 600,000 scrolls were held within its walls, although that is likely an overstatement.",
+      "distractors": [
+        "estimation",
+        "falsehood",
+        "presumption"
+      ]
+    },
+    {
+      "id": "v-c1-q31",
+      "word": "populated",
+      "synonym": "inhabited",
+      "meaningVi": "định cư, sinh sống tại",
+      "synVi": "cư trú",
+      "source": "Đề 1 • Passage 4 (Câu 31)",
+      "category": "Từ vựng đề thi thật",
+      "example": "The next wave of migrants populated New Guinea, gradually spreading to Fiji.",
+      "distractors": [
+        "exiled",
+        "traveled",
+        "governed"
+      ]
+    },
+    {
+      "id": "v-c1-q35",
+      "word": "specimens",
+      "synonym": "examples",
+      "meaningVi": "mẫu vật",
+      "synVi": "ví dụ điển hình / mẫu",
+      "source": "Đề 1 • Passage 4 (Câu 35)",
+      "category": "Từ vựng đề thi thật",
+      "example": "Numerous plant species, unique in the world, are on a small area of one mountain and are represented by only a few specimens.",
+      "distractors": [
+        "genres",
+        "features",
+        "images"
+      ]
+    },
+    {
+      "id": "v-c2-q3",
+      "word": "symptoms",
+      "synonym": "indications",
+      "meaningVi": "triệu chứng",
+      "synVi": "dấu hiệu bệnh",
+      "source": "Đề 2 • Passage 1 (Câu 3)",
+      "category": "Từ vựng đề thi thật",
+      "example": "Your symptoms could be caused by many other problems.",
+      "distractors": [
+        "diet",
+        "diagnosis",
+        "prescriptions"
+      ]
+    },
+    {
+      "id": "v-c2-q4",
+      "word": "set off",
+      "synonym": "triggered",
+      "meaningVi": "kích hoạt, gây ra",
+      "synVi": "làm bùng phát",
+      "source": "Đề 2 • Passage 1 (Câu 4)",
+      "category": "Từ vựng đề thi thật",
+      "example": "Migraines can be set off by foods containing tyramine, phenethylamine, monosodium glutamate, or sodium nitrate.",
+      "distractors": [
+        "relieved",
+        "identified",
+        "avoided"
+      ]
+    },
+    {
+      "id": "v-c2-q6",
+      "word": "hyperactive",
+      "synonym": "overly active",
+      "meaningVi": "hiếu động thái quá",
+      "synVi": "hoạt động quá mức",
+      "source": "Đề 2 • Passage 1 (Câu 6)",
+      "category": "Từ vựng đề thi thật",
+      "example": "Children who are hyperactive may benefit from eliminating food additives, especially colorings, and foods high in salicylates from their diets.",
+      "distractors": [
+        "unusually low activity",
+        "excited",
+        "inquisitive"
+      ]
+    },
+    {
+      "id": "v-c2-q12",
+      "word": "excluded",
+      "synonym": "not permitted in",
+      "meaningVi": "bị loại trừ, không cho vào",
+      "synVi": "không được phép tham gia",
+      "source": "Đề 2 • Passage 2 (Câu 12)",
+      "category": "Từ vựng đề thi thật",
+      "example": "Women are still excluded from most executive suites.",
+      "distractors": [
+        "often invited to",
+        "decorators of",
+        "charged admission to"
+      ]
+    },
+    {
+      "id": "v-c2-q18",
+      "word": "keep tabs on",
+      "synonym": "keep records of",
+      "meaningVi": "theo dõi, ghi chép sát",
+      "synVi": "giữ hồ sơ / giám sát",
+      "source": "Đề 2 • Passage 2 (Câu 18)",
+      "category": "Từ vựng đề thi thật",
+      "example": "When Kurtzig founded the business, her first product was software that let weekly newspapers keep tabs on their newspaper carriers and her office was a bedroom at home, with a shoebox under the bed to hold the company's cash.",
+      "distractors": [
+        "recognize the appearance of",
+        "provide transportation for",
+        "pay the salaries of"
+      ]
+    },
+    {
+      "id": "v-c2-q22",
+      "word": "corresponds",
+      "synonym": "matches",
+      "meaningVi": "tương ứng với",
+      "synVi": "khớp với",
+      "source": "Đề 2 • Passage 3 (Câu 22)",
+      "category": "Từ vựng đề thi thật",
+      "example": "It seems the reproductive cycle of a pine jay corresponds with the ripening of the pine's seed.",
+      "distractors": [
+        "includes",
+        "exposes",
+        "protects"
+      ]
+    },
+    {
+      "id": "v-c2-q28",
+      "word": "gradually",
+      "synonym": "slowly",
+      "meaningVi": "dần dần, từ từ",
+      "synVi": "chậm rãi theo thời gian",
+      "source": "Đề 2 • Passage 3 (Câu 28)",
+      "category": "Từ vựng đề thi thật",
+      "example": "None of these relationships are fixed, and it is likely that what starts as a parasitic relationship may gradually evolve into a mutualistic one.",
+      "distractors": [
+        "increasingly",
+        "constantly",
+        "rapidly"
+      ]
+    },
+    {
+      "id": "v-c2-q32",
+      "word": "immense",
+      "synonym": "immeasurable",
+      "meaningVi": "vô cùng to lớn",
+      "synVi": "không thể đo đếm",
+      "source": "Đề 2 • Passage 4 (Câu 32)",
+      "category": "Từ vựng đề thi thật",
+      "example": "However, because the force at the inner core is so immense, it cannot melt.",
+      "distractors": [
+        "compressed",
+        "dilated",
+        "varied"
+      ]
+    },
+    {
+      "id": "v-c2-q36",
+      "word": "phase",
+      "synonym": "period",
+      "meaningVi": "giai đoạn",
+      "synVi": "thời kỳ",
+      "source": "Đề 2 • Passage 4 (Câu 36)",
+      "category": "Từ vựng đề thi thật",
+      "example": "Primary waves are compression waves, meaning the yound is alternately compressed and expanded in the direction of propagation.",
+      "distractors": [
+        "change",
+        "heat",
+        "construction"
+      ]
+    },
+    {
+      "id": "v-c2-q37",
+      "word": "devastating",
+      "synonym": "destructive",
+      "meaningVi": "tàn phá nặng nề",
+      "synVi": "gây hủy hoại",
+      "source": "Đề 2 • Passage 4 (Câu 37)",
+      "category": "Từ vựng đề thi thật",
+      "example": "Surface waves can be the most devastating type of seismic wave due to their low frequency, long duration, and large amplitude.",
+      "distractors": [
+        "faint",
+        "productive",
+        "quiet"
+      ]
+    },
+    {
+      "id": "v-c3-q3",
+      "word": "evolved",
+      "synonym": "changed",
+      "meaningVi": "phát triển, tiến hóa",
+      "synVi": "thay đổi theo thời gian",
+      "source": "Đề 3 • Passage 1 (Câu 3)",
+      "category": "Từ vựng đề thi thật",
+      "example": "As a result, at the onset of World War I, the spirit and substance of American literature had evolved remarkably, just as its center of production had shifted from Boston to New York in the late 1880s and the sources of its energy to Chicago and the Midwest.",
+      "distractors": [
+        "became famous",
+        "turned back",
+        "diminished"
+      ]
+    },
+    {
+      "id": "v-c3-q5",
+      "word": "exotic",
+      "synonym": "unusual",
+      "meaningVi": "kỳ lạ, ngoại lai",
+      "synVi": "khác thường, độc đáo",
+      "source": "Đề 3 • Passage 1 (Câu 5)",
+      "category": "Từ vựng đề thi thật",
+      "example": "No longer was i! produced, at least in its popular forms, in the main by solemn, typically moralistic men from New England and the Old South; no longer were polite, well-dressed, grammatically correct, middle-class young people the only central characters in its narratives; no longer were these narratives to be set in exotic places and remote times; no longer, indeed, were fiction, poetry, drama, and formal history the chief acceptable forms of literary expression; no longer, finally, was literature read primarily by young, middle class women.",
+      "distractors": [
+        "urban",
+        "well-known",
+        "old-fashioned"
+      ]
+    },
+    {
+      "id": "v-c3-q13",
+      "word": "fair and square",
+      "synonym": "honest",
+      "meaningVi": "công bằng, minh bạch",
+      "synVi": "trung thực, sòng phẳng",
+      "source": "Đề 3 • Passage 2 (Câu 13)",
+      "category": "Từ vựng đề thi thật",
+      "example": "It was all fair and square the Indians had an attorney, an interpreter, and the sound advice of their squaws.",
+      "distractors": [
+        "simple",
+        "efficient",
+        "lucrative"
+      ]
+    },
+    {
+      "id": "v-c3-q17",
+      "word": "undaunted",
+      "synonym": "undiscouraged",
+      "meaningVi": "không nản lòng",
+      "synVi": "không bị nhụt chí",
+      "source": "Đề 3 • Passage 2 (Câu 17)",
+      "category": "Từ vựng đề thi thật",
+      "example": "Undaunted, he staked out more claims and lost them because he impatiently neglected to register his deeds.",
+      "distractors": [
+        "unscrupulous",
+        "fearless",
+        "uninformed"
+      ]
+    },
+    {
+      "id": "v-c3-q22",
+      "word": "composition",
+      "synonym": "make-up",
+      "meaningVi": "thành phần cấu tạo",
+      "synVi": "cấu trúc tạo thành",
+      "source": "Đề 3 • Passage 3 (Câu 22)",
+      "category": "Từ vựng đề thi thật",
+      "example": "These instruments operate outside Earth's atmosphere collecting information on the composition and behavior of objects in the Solar System, which has enabled researchers to hypothesize their origins.",
+      "distractors": [
+        "musical",
+        "evolution",
+        "revolution"
+      ]
+    },
+    {
+      "id": "v-c3-q23",
+      "word": "disturbed",
+      "synonym": "bothered",
+      "meaningVi": "bị quấy rầy, làm xáo trộn",
+      "synVi": "bị làm phiền / tác động",
+      "source": "Đề 3 • Passage 3 (Câu 23)",
+      "category": "Từ vựng đề thi thật",
+      "example": "[A] It is generally thought that a cloud of interstellar gas and dust known as a 'nebula', was disturbed by some major event in space, possibly a supernova, about five billion years ago and began to collapse under its own gravity, forming a cloud.",
+      "distractors": [
+        "broken",
+        "attracted",
+        "imported"
+      ]
+    },
+    {
+      "id": "v-c3-q32",
+      "word": "absorb",
+      "synonym": "take in",
+      "meaningVi": "hấp thụ",
+      "synVi": "thu nhận vào",
+      "source": "Đề 3 • Passage 4 (Câu 32)",
+      "category": "Từ vựng đề thi thật",
+      "example": "On average, 23 million square miles of tropical seas absorb an amount of solar radiation equal in heat content to about 250 million barrels of oil.",
+      "distractors": [
+        "reject",
+        "work together with",
+        "make efficient"
+      ]
+    },
+    {
+      "id": "v-c3-q33",
+      "word": "converted",
+      "synonym": "transformed",
+      "meaningVi": "được chuyển hóa",
+      "synVi": "được biến đổi",
+      "source": "Đề 3 • Passage 4 (Câu 33)",
+      "category": "Từ vựng đề thi thật",
+      "example": "If less than one tenth of this could be converted into electric power, it would provide more than 20 times the total amount of electricity utilized in America on any given day.",
+      "distractors": [
+        "consumed",
+        "released",
+        "used"
+      ]
+    },
+    {
+      "id": "v-c3-q38",
+      "word": "practical",
+      "synonym": "useful",
+      "meaningVi": "thiết thực, hữu ích",
+      "synVi": "có tính ứng dụng cao",
+      "source": "Đề 3 • Passage 4 (Câu 38)",
+      "category": "Từ vựng đề thi thật",
+      "example": "However, it was an impractical energy source as the materials used were expensive.",
+      "distractors": [
+        "unnecessary",
+        "swift",
+        "sensitive"
+      ]
+    },
+    {
+      "id": "v-c4-q2",
+      "word": "a bonanza",
+      "synonym": "a good investment",
+      "meaningVi": "nguồn lợi lớn, món hời",
+      "synVi": "khoản đầu tư sinh lời tốt",
+      "source": "Đề 4 • Passage 1 (Câu 2)",
+      "category": "Từ vựng đề thi thật",
+      "example": "During this period of urban expansion, speculative builders discovered a bonanza in the form of the row house.",
+      "distractors": [
+        "a confusing choice",
+        "a difficult challenge",
+        "an exciting design"
+      ]
+    },
+    {
+      "id": "v-c4-q3",
+      "word": "almost invariably",
+      "synonym": "usually",
+      "meaningVi": "hầu như luôn luôn",
+      "synVi": "thường xuyên, gần như không đổi",
+      "source": "Đề 4 • Passage 1 (Câu 3)",
+      "category": "Từ vựng đề thi thật",
+      "example": "Along New York's gridiron of streets and avenues rose block after block of row houses, which, by the 1880s, were almost invariably faced with brownstone.",
+      "distractors": [
+        "seldom",
+        "sometimes",
+        "never"
+      ]
+    },
+    {
+      "id": "v-c4-q12",
+      "word": "greater",
+      "synonym": "larger",
+      "meaningVi": "lớn hơn, nhiều hơn",
+      "synVi": "to lớn hơn",
+      "source": "Đề 4 • Passage 2 (Câu 12)",
+      "category": "Từ vựng đề thi thật",
+      "example": "Since water is the basis of life, composing the greater part of the tissues of all living things, the crucial problem of desert animals is to survive in a world where sources of flowing water are rare.",
+      "distractors": [
+        "stronger",
+        "more noticeable",
+        "heavier"
+      ]
+    },
+    {
+      "id": "v-c4-q16",
+      "word": "emaciated",
+      "synonym": "unhealthy",
+      "meaningVi": "gầy mòn, suy kiệt",
+      "synVi": "ốm yếu, không khỏe mạnh",
+      "source": "Đề 4 • Passage 2 (Câu 16)",
+      "category": "Từ vựng đề thi thật",
+      "example": "Yet they are not emaciated.",
+      "distractors": [
+        "wild",
+        "cunning",
+        "unmanageable"
+      ]
+    },
+    {
+      "id": "v-c4-q18",
+      "word": "subterranean",
+      "synonym": "underground",
+      "meaningVi": "dưới lòng đất",
+      "synVi": "ngầm dưới mặt đất",
+      "source": "Đề 4 • Passage 2 (Câu 18)",
+      "category": "Từ vựng đề thi thật",
+      "example": "An example of a desert animal that has adapted to subterranean living and lack of water is the kangaroo rat.",
+      "distractors": [
+        "safe",
+        "precarious",
+        "harsh"
+      ]
+    },
+    {
+      "id": "v-c4-q22",
+      "word": "breaks down",
+      "synonym": "decomposes",
+      "meaningVi": "phân hủy, tách vỡ",
+      "synVi": "bị phân rã",
+      "source": "Đề 4 • Passage 3 (Câu 22)",
+      "category": "Từ vựng đề thi thật",
+      "example": "Atmospheric fixation occurs through lightning, forest fires, or even hot lava flows where energy breaks down nitrogen molecules and enables their atoms to combine with oxygen in the air, thus forming nitrogen oxides.",
+      "distractors": [
+        "destroys",
+        "discontinues",
+        "ceases"
+      ]
+    },
+    {
+      "id": "v-c4-q25",
+      "word": "affected",
+      "synonym": "influenced",
+      "meaningVi": "bị tác động / ảnh hưởng",
+      "synVi": "chịu ảnh hưởng",
+      "source": "Đề 4 • Passage 3 (Câu 25)",
+      "category": "Từ vựng đề thi thật",
+      "example": "More than 90% of all nitrogen fixation is affected by them.",
+      "distractors": [
+        "driven",
+        "stopped",
+        "changed"
+      ]
+    },
+    {
+      "id": "v-c4-q27",
+      "word": "invade",
+      "synonym": "occupy",
+      "meaningVi": "xâm nhập vào",
+      "synVi": "chiếm đóng / tiến vào",
+      "source": "Đề 4 • Passage 3 (Câu 27)",
+      "category": "Từ vựng đề thi thật",
+      "example": "The symbiotic, nitrogen-fixing bacteria invade the root hairs of plants.",
+      "distractors": [
+        "attack",
+        "defend",
+        "dominate"
+      ]
+    },
+    {
+      "id": "v-c4-q32",
+      "word": "progressed",
+      "synonym": "advanced",
+      "meaningVi": "tiến triển, tiến bộ",
+      "synVi": "phát triển lên",
+      "source": "Đề 4 • Passage 4 (Câu 32)",
+      "category": "Từ vựng đề thi thật",
+      "example": "The best example of how these rights have progressed is in two nations that share a common history, Great Britain and the United States of America.",
+      "distractors": [
+        "withheld",
+        "withstood",
+        "contained"
+      ]
+    },
+    {
+      "id": "v-c4-q37",
+      "word": "stalled",
+      "synonym": "halted",
+      "meaningVi": "bị đình trệ",
+      "synVi": "bị chững lại, tạm dừng",
+      "source": "Đề 4 • Passage 4 (Câu 37)",
+      "category": "Từ vựng đề thi thật",
+      "example": "While popular suffrage reform stalled in Great Britain, it accelerated in America during this period.",
+      "distractors": [
+        "prevented",
+        "profited",
+        "contributed"
+      ]
+    },
+    {
+      "id": "v-c5-q2",
+      "word": "intemperate",
+      "synonym": "immoderate",
+      "meaningVi": "quá khích, thiếu kiềm chế",
+      "synVi": "không điều độ",
+      "source": "Đề 5 • Passage 1 (Câu 2)",
+      "category": "Từ vựng đề thi thật",
+      "example": "The influx of Americans into Oregon in the 1840s ignited a dispute between Britain and the United States that, in its more intemperate phases, was accompanied by shrill demands in both counties for war.",
+      "distractors": [
+        "untimely",
+        "initial",
+        "uninformed"
+      ]
+    },
+    {
+      "id": "v-c5-q3",
+      "word": "fixed",
+      "synonym": "established",
+      "meaningVi": "được ấn định rõ",
+      "synVi": "được thiết lập",
+      "source": "Đề 5 • Passage 1 (Câu 3)",
+      "category": "Từ vựng đề thi thật",
+      "example": "The argument originated in the fact that the boundaries of Oregon had never been clearly fixed.",
+      "distractors": [
+        "repaired",
+        "adjusted",
+        "built"
+      ]
+    },
+    {
+      "id": "v-c5-q4",
+      "word": "remote",
+      "synonym": "far away",
+      "meaningVi": "xa xôi, hẻo lánh",
+      "synVi": "cách xa",
+      "source": "Đề 5 • Passage 1 (Câu 4)",
+      "category": "Từ vựng đề thi thật",
+      "example": "Though many eastem Americans considered Oregon country too remote to become excited about, demands for its occupation were shouted with almost religious fervor.",
+      "distractors": [
+        "dangerous",
+        "large",
+        "uninteresting"
+      ]
+    },
+    {
+      "id": "v-c5-q6",
+      "word": "ardent",
+      "synonym": "enthusiastic",
+      "meaningVi": "nồng nhiệt, hăng hái",
+      "synVi": "nhiệt huyết",
+      "source": "Đề 5 • Passage 1 (Câu 6)",
+      "category": "Từ vựng đề thi thật",
+      "example": "Polk, an ardent expansionist, in the White House.",
+      "distractors": [
+        "superficial",
+        "old",
+        "moderate"
+      ]
+    },
+    {
+      "id": "v-c5-q12",
+      "word": "constraints",
+      "synonym": "restrictions",
+      "meaningVi": "sự ràng buộc, giới hạn",
+      "synVi": "sự hạn chế",
+      "source": "Đề 5 • Passage 2 (Câu 12)",
+      "category": "Từ vựng đề thi thật",
+      "example": "For all their great diversity of shapes and sizes, glaciers can be divided into two essential types: valley glaciers, which flow downhill from mountains and are shaped by the constraints of topography, and ice sheets, which flow outward in all directions from domelike centers of accumulated ice to cover vast expanses of terrain.",
+      "distractors": [
+        "height",
+        "beauty",
+        "speed"
+      ]
+    },
+    {
+      "id": "v-c5-q16",
+      "word": "trapped",
+      "synonym": "enclosed",
+      "meaningVi": "bị mắc kẹt / giữ lại",
+      "synVi": "bị bao bọc bên trong",
+      "source": "Đề 5 • Passage 2 (Câu 16)",
+      "category": "Từ vựng đề thi thật",
+      "example": "As new layers of snow and ice, -snow that survives the melting of the previous summer, accumulate, they squeeze out most of the air bubbles trapped within and between the crystals below.",
+      "distractors": [
+        "hunted",
+        "formed",
+        "stranded"
+      ]
+    },
+    {
+      "id": "v-c5-q19",
+      "word": "significantly",
+      "synonym": "notably",
+      "meaningVi": "một cách đáng kể",
+      "synVi": "rõ rệt, nổi bật",
+      "source": "Đề 5 • Passage 2 (Câu 19)",
+      "category": "Từ vựng đề thi thật",
+      "example": "For all their great diversity of shapes and sizes, glaciers can be divided into two essential types: valley glaciers, which flow downhill from mountains and are shaped by the constraints of topography, and ice sheets, which flow outward in all directions from domelike centers of accumulated ice to cover vast expanses of terrain.",
+      "distractors": [
+        "quickly",
+        "naturally",
+        "thoroughly"
+      ]
+    },
+    {
+      "id": "v-c5-q22",
+      "word": "incisions",
+      "synonym": "cuts",
+      "meaningVi": "vết khắc, đường rạch",
+      "synVi": "vết cắt",
+      "source": "Đề 5 • Passage 3 (Câu 22)",
+      "category": "Từ vựng đề thi thật",
+      "example": "The decoration of pottery began with simple incisions, which were later painted on.",
+      "distractors": [
+        "figures",
+        "squares",
+        "paintings"
+      ]
+    },
+    {
+      "id": "v-c5-q24",
+      "word": "gleaming",
+      "synonym": "shiny",
+      "meaningVi": "sáng bóng, lấp lánh",
+      "synVi": "bóng loáng",
+      "source": "Đề 5 • Passage 3 (Câu 24)",
+      "category": "Từ vựng đề thi thật",
+      "example": "[C] ms gleaming pottery became popular not only in China, but in West Asia as well.",
+      "distractors": [
+        "dull",
+        "delicate",
+        "soft"
+      ]
+    },
+    {
+      "id": "v-c5-q27",
+      "word": "deceased",
+      "synonym": "dead",
+      "meaningVi": "người đã khuất",
+      "synVi": "đã qua đời",
+      "source": "Đề 5 • Passage 3 (Câu 27)",
+      "category": "Từ vựng đề thi thật",
+      "example": "Jade utensils were laid over the deceased and some were placed In the mouth or enclosed In the hand.",
+      "distractors": [
+        "sick",
+        "dying",
+        "diseased"
+      ]
+    },
+    {
+      "id": "v-c5-q31",
+      "word": "inactive",
+      "synonym": "motionless",
+      "meaningVi": "không hoạt động, trơ",
+      "synVi": "bất động, không phản ứng",
+      "source": "Đề 5 • Passage 4 (Câu 31)",
+      "category": "Từ vựng đề thi thật",
+      "example": "He observed that tartrate, when created in a laboratory, was optically inactive.",
+      "distractors": [
+        "occupied",
+        "dangerous",
+        "reactive"
+      ]
+    },
+    {
+      "id": "v-c5-q34",
+      "word": "necessitate",
+      "synonym": "require",
+      "meaningVi": "đòi hỏi phải có",
+      "synVi": "yêu cầu cần thiết",
+      "source": "Đề 5 • Passage 4 (Câu 34)",
+      "category": "Từ vựng đề thi thật",
+      "example": "Pasteur proved that yeast was an organism which did not necessitate oxygen for fermentation to occur.",
+      "distractors": [
+        "facilitate",
+        "produce",
+        "consume"
+      ]
+    },
+    {
+      "id": "v-c5-q37",
+      "word": "ingenious",
+      "synonym": "original",
+      "meaningVi": "khéo léo, độc đáo",
+      "synVi": "sáng tạo, nguyên bản",
+      "source": "Đề 5 • Passage 4 (Câu 37)",
+      "category": "Từ vựng đề thi thật",
+      "example": "Pasteur carried out ingenious experiments wiping out every argument in favor of spontaneous generation.",
+      "distractors": [
+        "tremendous",
+        "controlled",
+        "significant"
+      ]
+    },
+    {
+      "id": "v-b2-1",
+      "word": "alleviate",
+      "synonym": "ease / reduce",
+      "meaningVi": "làm giảm bớt (gánh nặng, ùn tắc, căng thẳng)",
+      "synVi": "ease / reduce",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Imposing green taxes can alleviate traffic congestion in major cities.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-2",
+      "word": "mitigate",
+      "synonym": "lessen / minimize",
+      "meaningVi": "giảm thiểu tác động tiêu cực",
+      "synVi": "lessen / minimize",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Parents should set strict time limits to mitigate the negative effects of gaming.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-3",
+      "word": "detrimental",
+      "synonym": "harmful / damaging",
+      "meaningVi": "gây hại, bất lợi",
+      "synVi": "harmful / damaging",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Excessive consumption of fast food is detrimental to children's health.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-4",
+      "word": "ubiquitous",
+      "synonym": "widespread / everywhere",
+      "meaningVi": "phổ biến khắp mọi nơi",
+      "synVi": "widespread / everywhere",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Smartphones have become ubiquitous in modern daily life.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-5",
+      "word": "indispensable",
+      "synonym": "essential / vital",
+      "meaningVi": "không thể thiếu",
+      "synVi": "essential / vital",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Public transportation is an indispensable part of sustainable urban planning.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-6",
+      "word": "drawback",
+      "synonym": "disadvantage / downside",
+      "meaningVi": "nhược điểm, hạn chế",
+      "synVi": "disadvantage / downside",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "One major drawback of low-cost airlines is limited legroom.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-7",
+      "word": "lucrative",
+      "synonym": "profitable / high-paying",
+      "meaningVi": "sinh lời cao, béo bở",
+      "synVi": "profitable / high-paying",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Technology has created lucrative career opportunities for young graduates.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-8",
+      "word": "feasible",
+      "synonym": "practical / achievable",
+      "meaningVi": "khả thi",
+      "synVi": "practical / achievable",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Building community recycling centers is a feasible solution to landfill waste.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-9",
+      "word": "impose strict regulations",
+      "synonym": "enforce tough rules",
+      "meaningVi": "áp đặt quy định nghiêm ngặt",
+      "synVi": "enforce tough rules",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Governments should impose strict regulations on industrial emissions.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-10",
+      "word": "play a pivotal role in",
+      "synonym": "be crucial to",
+      "meaningVi": "đóng vai trò then chốt trong",
+      "synVi": "be crucial to",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Education plays a pivotal role in shaping a student's future career.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-11",
+      "word": "raise public awareness",
+      "synonym": "educate the community",
+      "meaningVi": "nâng cao nhận thức cộng đồng",
+      "synVi": "educate the community",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Schools must launch campaigns to raise public awareness of recycling.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-12",
+      "word": "strike a balance between",
+      "synonym": "manage both fairly",
+      "meaningVi": "cân bằng giữa hai yếu tố",
+      "synVi": "manage both fairly",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Working adults often struggle to strike a balance between work and family.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-13",
+      "word": "on the verge of",
+      "synonym": "about to / close to",
+      "meaningVi": "trên bờ vực / sắp sửa",
+      "synVi": "about to / close to",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Many rare species on remote islands are on the verge of extinction.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-14",
+      "word": "take measures to",
+      "synonym": "take steps to",
+      "meaningVi": "áp dụng biện pháp để",
+      "synVi": "take steps to",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Authorities must take immediate measures to curb youth crime.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-15",
+      "word": "foster",
+      "synonym": "encourage / promote",
+      "meaningVi": "thúc đẩy, nuôi dưỡng",
+      "synVi": "encourage / promote",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Extracurricular clubs help foster teamwork and communication skills.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-16",
+      "word": "enhance",
+      "synonym": "improve / boost",
+      "meaningVi": "nâng cao, cải thiện",
+      "synVi": "improve / boost",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Learning music early can enhance children's memory and reasoning.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-17",
+      "word": "predominantly",
+      "synonym": "mainly / mostly",
+      "meaningVi": "chủ yếu, phần lớn",
+      "synVi": "mainly / mostly",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Desert creatures are predominantly nocturnal to avoid midday heat.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-18",
+      "word": "unprecedented",
+      "synonym": "never seen before",
+      "meaningVi": "chưa từng có tiền lệ",
+      "synVi": "never seen before",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Urban cities experienced unprecedented population growth after industrialization.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-19",
+      "word": "rely heavily on",
+      "synonym": "depend strongly on",
+      "meaningVi": "phụ thuộc nặng nề vào",
+      "synVi": "depend strongly on",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Modern factories rely heavily on automated machinery.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-20",
+      "word": "bridge the gap",
+      "synonym": "reduce differences",
+      "meaningVi": "thu hẹp khoảng cách",
+      "synVi": "reduce differences",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Affordable air travel helps bridge cultural gaps across nations.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-21",
+      "word": "in the long run",
+      "synonym": "over time / eventually",
+      "meaningVi": "về lâu dài",
+      "synVi": "over time / eventually",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Investing in clean energy brings huge economic benefits in the long run.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-22",
+      "word": "counterproductive",
+      "synonym": "having the opposite effect",
+      "meaningVi": "phản tác dụng",
+      "synVi": "having the opposite effect",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Overly harsh punishment without guidance can be counterproductive.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-23",
+      "word": "cost-effective",
+      "synonym": "economical / good value",
+      "meaningVi": "tiết kiệm chi phí mà hiệu quả",
+      "synVi": "economical / good value",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Online shopping allows buyers to compare prices in a cost-effective way.",
+      "distractors": []
+    },
+    {
+      "id": "v-b2-24",
+      "word": "enrich",
+      "synonym": "make richer / improve",
+      "meaningVi": "làm phong phú thêm",
+      "synVi": "make richer / improve",
+      "source": "Từ vựng B2 ăn điểm Viết & Nói",
+      "category": "Từ vựng học thuật 6+",
+      "example": "Reading diverse genres enriches our vocabulary and inner life.",
+      "distractors": []
+    }
+  ],
+  "dictationClips": [
+    {
+      "id": "dic-c1-p2_c1",
+      "title": "Đề 1 • Part 2 • Đoạn 1 (Lịch hẹn phòng khám)",
+      "audio": "assets/audio/T1-P2-CON1.mp3",
+      "template": "W: Mr. Stone, this is Susan White from the Speedy Medical Center. I am {{0}} to remind you that you have an appointment with Dr. Johnson {{1}} at 11. M: Ah, yes, thank you for reminding me. You know, if you hadn't called, I would've {{2}} forgotten all about it. I've been so busy lately. W: Well, we call all of our {{3}} a day before their scheduled appointment. Anyway, please get here 10 {{4}} before your appointment since there are some forms that you have to fill out. Also, don't forget to bring your {{5}} information. M: Okay, I will remember to bring it with me. Thanks, and I will see you tomorrow then.",
+      "blanks": [
+        "calling",
+        "tomorrow",
+        "completely",
+        "clients",
+        "minutes",
+        "insurance"
+      ],
+      "fullText": "W: Mr. Stone, this is Susan White from the Speedy Medical Center. I am calling to remind you that you have an appointment with Dr. Johnson tomorrow at 11. M: Ah, yes, thank you for reminding me. You know, if you hadn't called, I would've completely forgotten all about it. I've been so busy lately. W: Well, we call all of our clients a day before their scheduled appointment. Anyway, please get here 10 minutes before your appointment since there are some forms that you have to fill out. Also, don't forget to bring your insurance information. M: Okay, I will remember to bring it with me. Thanks, and I will see you tomorrow then."
+    },
+    {
+      "id": "dic-c1-p2_c2",
+      "title": "Đề 1 • Part 2 • Đoạn 2 (Nghiên cứu sức khỏe)",
+      "audio": "assets/audio/T1-P2-CON2.mp3",
+      "template": "M: I just read an {{0}} in the paper about the medical {{1}} being held in the city this weekend. I'm really {{2}} forward to going there. W: Really? I am {{3}} of going as well. I really want to listen to the talk on that study about {{4}}. A lot of my patients have been {{5}} it to me lately. M: Yes, my patients have been asking me about it, too. Hey, do you want to go together this Saturday? W: All right. in-laws are coming for a visit this Sunday, so Saturday will be perfect.",
+      "blanks": [
+        "article",
+        "conference",
+        "looking",
+        "thinking",
+        "soybeans",
+        "mentioning"
+      ],
+      "fullText": "M: I just read an article in the paper about the medical conference being held in the city this weekend. I'm really looking forward to going there. W: Really? I am thinking of going as well. I really want to listen to the talk on that study about soybeans. A lot of my patients have been mentioning it to me lately. M: Yes, my patients have been asking me about it, too. Hey, do you want to go together this Saturday? W: All right. in-laws are coming for a visit this Sunday, so Saturday will be perfect."
+    },
+    {
+      "id": "dic-c1-p2_c3",
+      "title": "Đề 1 • Part 2 • Đoạn 3 (Dịch vụ & bảo hành)",
+      "audio": "assets/audio/T1-P2-CON3.mp3",
+      "template": "W: I think the {{0}} was quite satisfied with the {{1}} we provided. M: Yes, I think he was {{2}} happy because he thought the {{3}} had expired. He {{4}} to get the repair done at no cost . W: Well, I am glad that we were able to help a good customer. You know, it's {{5}} like that who will continue to come back to our store. M: Yes, I agree with you. I think it's very important that we fry to keep all of our customers happy.",
+      "blanks": [
+        "customer",
+        "service",
+        "especially",
+        "warranty",
+        "managed",
+        "customers"
+      ],
+      "fullText": "W: I think the customer was quite satisfied with the service we provided. M: Yes, I think he was especially happy because he thought the warranty had expired. He managed to get the repair done at no cost . W: Well, I am glad that we were able to help a good customer. You know, it's customers like that who will continue to come back to our store. M: Yes, I agree with you. I think it's very important that we fry to keep all of our customers happy."
+    },
+    {
+      "id": "dic-c1-p3_l1",
+      "title": "Đề 1 • Part 3 • Bài 1 (Ngành Khoa học Chính trị)",
+      "audio": "assets/audio/T1-P3-L1.mp3",
+      "template": "{{0}}. W: Hi, there. I was looking for information about becoming a {{1}} science major. M: Sure. We have some brochures right here. W: Thanks, but could I ask you a few questions? M: No {{2}}. Fire away. W: Are there many requirements for Political Science? M: Uh, not really ... Just you must take Political Science 1 and 2, a general history Class, and a {{3}} seminar. W: I thought you had to take economics, too. M: Not for the general Political Science {{4}}. But there are a couple of specialized programs that have {{5}} requirements. W: 0k, really? What are they? M: Well, there is the International Relations program. It is more interdisciplinary, so it requires economics and a second history credit; the two history credits have to be in different regions. nere is also the honors Political Science program.",
+      "blanks": [
+        "campus",
+        "political",
+        "problem",
+        "writing",
+        "program",
+        "additional"
+      ],
+      "fullText": "campus. W: Hi, there. I was looking for information about becoming a political science major. M: Sure. We have some brochures right here. W: Thanks, but could I ask you a few questions? M: No problem. Fire away. W: Are there many requirements for Political Science? M: Uh, not really ... Just you must take Political Science 1 and 2, a general history Class, and a writing seminar. W: I thought you had to take economics, too. M: Not for the general Political Science program. But there are a couple of specialized programs that have additional requirements. W: 0k, really? What are they? M: Well, there is the International Relations program. It is more interdisciplinary, so it requires economics and a second history credit; the two history credits have to be in different regions. nere is also the honors Political Science program."
+    },
+    {
+      "id": "dic-c1-p3_l2",
+      "title": "Đề 1 • Part 3 • Bài 2 (Đăng ký ký túc xá)",
+      "audio": "assets/audio/T1-P3-L2.mp3",
+      "template": "M: Hey, Clara. Got a {{0}}? W: Oh, hi, Will. Sure, I've got plenty of time. What's the matter? M: Did you see the poster {{1}} that our debate club meeting tonight had been moved? W: Oh yes, you didn't get the email? M: {{2}} hasn't been working these few days, so I can't get access to my mailbox. Anywq, why has it been moved? W: That whole wing of the Student Union {{3}} is getting repainted today, So it's off-limits until the paint dries, {{4}} properly and the workers clean everything up. M: It's about time. The club {{5}} in the student building have been looking rundown for quite a while now. A new paint-job would do them a world of good. W: And the rooms are going to be repainted in a lighter color, too. That old paint was too dark and depressing. M: A lighter color would help everything look bigger, too.",
+      "blanks": [
+        "minute",
+        "saying",
+        "computer",
+        "building",
+        "vented",
+        "offices"
+      ],
+      "fullText": "M: Hey, Clara. Got a minute? W: Oh, hi, Will. Sure, I've got plenty of time. What's the matter? M: Did you see the poster saying that our debate club meeting tonight had been moved? W: Oh yes, you didn't get the email? M: computer hasn't been working these few days, so I can't get access to my mailbox. Anywq, why has it been moved? W: That whole wing of the Student Union building is getting repainted today, So it's off-limits until the paint dries, vented properly and the workers clean everything up. M: It's about time. The club offices in the student building have been looking rundown for quite a while now. A new paint-job would do them a world of good. W: And the rooms are going to be repainted in a lighter color, too. That old paint was too dark and depressing. M: A lighter color would help everything look bigger, too."
+    },
+    {
+      "id": "dic-c1-p3_l3",
+      "title": "Đề 1 • Part 3 • Bài 3 (Bài giảng Phim khoa học viễn tưởng)",
+      "audio": "assets/audio/T1-P3-L3.mp3",
+      "template": "{{0}} about science fiction and popular {{1}}. Science fiction is very popular these days — in books, in movies, and on TV. Unfortunately, popular science fiction is often a lot more \"fiction\" and not so much \"science. \" One of the most common problems is science fiction's {{2}} with faster-than-light travel. We know that is impossible, as it {{3}} Einstein's basic theory of space and time, but on Star Trek and other science fiction shows, spaceships jump from star to star and galaxy to galaxy like you or I might want to drive to another city. In tndh, the {{4}} star to Earth, Proxima Centauri, is over three light years awo.'. That means traveling at the speed of light, the fastest speed anyone theoretically could travel, it would take three years to make it to our {{5}} neighbor. Other stars and galaxies are routinely thousands and millions of light years away, making intergalactic travel an impossibility.",
+      "blanks": [
+        "talking",
+        "culture",
+        "fascination",
+        "violates",
+        "closest",
+        "nearest"
+      ],
+      "fullText": "talking about science fiction and popular culture. Science fiction is very popular these days — in books, in movies, and on TV. Unfortunately, popular science fiction is often a lot more \"fiction\" and not so much \"science. \" One of the most common problems is science fiction's fascination with faster-than-light travel. We know that is impossible, as it violates Einstein's basic theory of space and time, but on Star Trek and other science fiction shows, spaceships jump from star to star and galaxy to galaxy like you or I might want to drive to another city. In tndh, the closest star to Earth, Proxima Centauri, is over three light years awo.'. That means traveling at the speed of light, the fastest speed anyone theoretically could travel, it would take three years to make it to our nearest neighbor. Other stars and galaxies are routinely thousands and millions of light years away, making intergalactic travel an impossibility."
+    },
+    {
+      "id": "dic-c2-p2_c1",
+      "title": "Đề 2 • Part 2 • Đoạn 1 (Chuẩn bị công tác)",
+      "audio": "assets/audio/T2-P2-CON1.mp3",
+      "template": "W: Our {{0}} has been {{1}} {{2}} today. Could you come and take a look at it for us? M: Okay, but did you check to see if any paper is {{3}} {{4}}? W: Yes, I did, but that's not the {{5}}. I think the problem may be more serious. M: All right, but I have to run across town this morning to fix a machine there, so I don't think I can make it to your office until after lunch.",
+      "blanks": [
+        "copier",
+        "acting",
+        "strangely",
+        "jammed",
+        "inside",
+        "problem"
+      ],
+      "fullText": "W: Our copier has been acting strangely today. Could you come and take a look at it for us? M: Okay, but did you check to see if any paper is jammed inside? W: Yes, I did, but that's not the problem. I think the problem may be more serious. M: All right, but I have to run across town this morning to fix a machine there, so I don't think I can make it to your office until after lunch."
+    },
+    {
+      "id": "dic-c2-p2_c2",
+      "title": "Đề 2 • Part 2 • Đoạn 2 (Tìm sách thư viện)",
+      "audio": "assets/audio/T2-P2-CON2.mp3",
+      "template": "W: Hi, there. I'm having {{0}} finding this certain book on medieval German {{1}}. M: Let me check on the computer. Hmm ... it appears that we don't have it. W: Oh, no. It was really important for an essay I'm working on right now. M: Well, we have a {{2}} computer system that is connected to the other university {{3}} in the state. I can search them all to see where your book is, then order it from the nearest university. You could borrow it from another {{4}}. W: That would be great. How long will it take? M: We can usually get a book here in Ovo or three days. But the lending period is {{5}} than for a normal book - only 10 days instead of two weeks. And if you're late returning books from other libraries, the overdue fine is a lot larger. W: 1 won't be late.",
+      "blanks": [
+        "trouble",
+        "nobility",
+        "central",
+        "libraries",
+        "library",
+        "shorter"
+      ],
+      "fullText": "W: Hi, there. I'm having trouble finding this certain book on medieval German nobility. M: Let me check on the computer. Hmm ... it appears that we don't have it. W: Oh, no. It was really important for an essay I'm working on right now. M: Well, we have a central computer system that is connected to the other university libraries in the state. I can search them all to see where your book is, then order it from the nearest university. You could borrow it from another library. W: That would be great. How long will it take? M: We can usually get a book here in Ovo or three days. But the lending period is shorter than for a normal book - only 10 days instead of two weeks. And if you're late returning books from other libraries, the overdue fine is a lot larger. W: 1 won't be late."
+    },
+    {
+      "id": "dic-c2-p2_c3",
+      "title": "Đề 2 • Part 2 • Đoạn 3 (Gặp gỡ khách hàng mới)",
+      "audio": "assets/audio/T2-P2-CON3.mp3",
+      "template": "M: What's the {{0}}, Jane? W: Oh, I was supposed to meet James for a study session at 4, but he's late. M: James is like that. I always give {{1}} an extra 15 minutes or so whenever I have an {{2}} with him. W: That's not a bad idea. I'd like to have him waiting for me for a change. M: Yeah, some {{3}} are just irresponsible like that. I remember once he was actually late for the exam. Nearly 20 minutes late, and he just comes {{4}} in, like there's nothing wrong. He wasn't wowied or {{5}}. W: I can't imagine myself being like that. I always leave myself extra time, just to make sure I'm always ready and on time. M: Oh, there he comes now. W: It's about time. M: How long are you guys planning on studying? W: Pretty late. We have a big chemistry test tomorrow and I'm really behind.",
+      "blanks": [
+        "matter",
+        "myself",
+        "appointment",
+        "people",
+        "walking",
+        "anything"
+      ],
+      "fullText": "M: What's the matter, Jane? W: Oh, I was supposed to meet James for a study session at 4, but he's late. M: James is like that. I always give myself an extra 15 minutes or so whenever I have an appointment with him. W: That's not a bad idea. I'd like to have him waiting for me for a change. M: Yeah, some people are just irresponsible like that. I remember once he was actually late for the exam. Nearly 20 minutes late, and he just comes walking in, like there's nothing wrong. He wasn't wowied or anything. W: I can't imagine myself being like that. I always leave myself extra time, just to make sure I'm always ready and on time. M: Oh, there he comes now. W: It's about time. M: How long are you guys planning on studying? W: Pretty late. We have a big chemistry test tomorrow and I'm really behind."
+    },
+    {
+      "id": "dic-c2-p3_l1",
+      "title": "Đề 2 • Part 3 • Bài 1 (Gia hạn bài luận)",
+      "audio": "assets/audio/T2-P3-L1.mp3",
+      "template": "W: Can you {{0}} Professor Kensington postponed the due date for the term paper this morning? It's {{1}}! M: Yeah, it was crazy! I've been spending days and nights in the {{2}} lab writing up that paper. I only did that because he kept on emphasizing that he won't take any paper that's not in his {{3}} by noon today. W: I heard that, too. Jessica and I stayed up half the night trying to {{4}} it. I think it was three o'clock in the morning when we finally had the third draft. I barely had any sleep. M: You had Jessica to help you? At least you had {{5}} to proofread your paper and help you with the research. It was a nightmare for me. I didn't even have time to proofread my paper. W: Well, I'm really upset that Professor Kensington was so inconsiderate. Don't you agree? M: I guess it was a hasty change, but...",
+      "blanks": [
+        "believe",
+        "unbelievable",
+        "computer",
+        "office",
+        "finish",
+        "someone"
+      ],
+      "fullText": "W: Can you believe Professor Kensington postponed the due date for the term paper this morning? It's unbelievable! M: Yeah, it was crazy! I've been spending days and nights in the computer lab writing up that paper. I only did that because he kept on emphasizing that he won't take any paper that's not in his office by noon today. W: I heard that, too. Jessica and I stayed up half the night trying to finish it. I think it was three o'clock in the morning when we finally had the third draft. I barely had any sleep. M: You had Jessica to help you? At least you had someone to proofread your paper and help you with the research. It was a nightmare for me. I didn't even have time to proofread my paper. W: Well, I'm really upset that Professor Kensington was so inconsiderate. Don't you agree? M: I guess it was a hasty change, but..."
+    },
+    {
+      "id": "dic-c2-p3_l2",
+      "title": "Đề 2 • Part 3 • Bài 2 (Thực hành Hóa học)",
+      "audio": "assets/audio/T2-P3-L2.mp3",
+      "template": "W: Professor Atkins, could I get some help with my {{0}} lab? P: Certainly, Julie. What's the problem? Are you having trouble understanding some of the experiments ? W: ()h, no, I {{1}} the experiment ...perhaps I only think that I understand it. P: What do you mean? Do you or don't you? W: Well, I tried the latest experiment by {{2}}, based on what i understood from your lectures and lab session ... but I seem to come up with really {{3}} results from what the textbook indicates I should he {{4}}. p: That certainly is a possibility. Remember, the textbook tends to give you an ideal explanation of the experiments. But in real life, any {{5}} of factors can cause you to get results that might not be the ideal or preferred outcome. W: Oh, that's good ... so any result is acceptable?",
+      "blanks": [
+        "chemistry",
+        "understand",
+        "myself",
+        "different",
+        "getting",
+        "number"
+      ],
+      "fullText": "W: Professor Atkins, could I get some help with my chemistry lab? P: Certainly, Julie. What's the problem? Are you having trouble understanding some of the experiments ? W: ()h, no, I understand the experiment ...perhaps I only think that I understand it. P: What do you mean? Do you or don't you? W: Well, I tried the latest experiment by myself, based on what i understood from your lectures and lab session ... but I seem to come up with really different results from what the textbook indicates I should he getting. p: That certainly is a possibility. Remember, the textbook tends to give you an ideal explanation of the experiments. But in real life, any number of factors can cause you to get results that might not be the ideal or preferred outcome. W: Oh, that's good ... so any result is acceptable?"
+    },
+    {
+      "id": "dic-c2-p3_l3",
+      "title": "Đề 2 • Part 3 • Bài 3 (Bài giảng Địa lý Alaska)",
+      "audio": "assets/audio/T2-P3-L3.mp3",
+      "template": "We'll be {{0}} into the largest state in America, Alaska. If you look at the location of Alaska on the map, you can see that it is {{1}} by Canada on the east, the Arctic Ocean on the north, the Bering Strait and Bering Sea to the east, and the Gulf of Alaska ... wait a minute . sorry about that... to the west and the Gulf of Alaska to the south. And as you can see on the map, Alaska has a greater land area than California and Texas {{2}}. Now, although there are many cities in Alaska, the population is so low that an {{3}} number of students in a {{4}} school classroom is only about 10. You can {{5}} many desolate small towns scattered around Alaska. It's probably because roads and railways serve only certain portions of the state.",
+      "blanks": [
+        "looking",
+        "bordered",
+        "combined",
+        "average",
+        "middle",
+        "imagine"
+      ],
+      "fullText": "We'll be looking into the largest state in America, Alaska. If you look at the location of Alaska on the map, you can see that it is bordered by Canada on the east, the Arctic Ocean on the north, the Bering Strait and Bering Sea to the east, and the Gulf of Alaska ... wait a minute . sorry about that... to the west and the Gulf of Alaska to the south. And as you can see on the map, Alaska has a greater land area than California and Texas combined. Now, although there are many cities in Alaska, the population is so low that an average number of students in a middle school classroom is only about 10. You can imagine many desolate small towns scattered around Alaska. It's probably because roads and railways serve only certain portions of the state."
+    }
+  ],
+  "writingUpgrades": {
+    "sentenceClinics": [
+      {
+        "id": "wc-1",
+        "category": "Task 1 — Lỗi ngữ pháp & Mở bài (từ bài Band 4 Writing skills.pptx)",
+        "weak": "Thank for your letter. I'm sure with you, then. An can fit in with your family.",
+        "issues": [
+          "Sai cấu trúc 'Thank for' (thiếu 'you' hoặc 'Thanks for')",
+          "Câu cụt, không tự nhiên ('I'm sure with you, then')"
+        ],
+        "upgraded": "Thank you so much for your email. I am delighted to hear from you, and I firmly believe that An will fit right in with your family.",
+        "techniques": [
+          "Cụm cố định: delighted to hear from you / fit right in with",
+          "Câu ghép dùng liên từ tự nhiên"
+        ]
+      },
+      {
+        "id": "wc-2",
+        "category": "Task 1 — Mô tả tính cách & sở thích (Band 4 → Band 6.5+)",
+        "weak": "She is 19 years old and she is a study. She like watch cartoon film or go to the cinema.",
+        "issues": [
+          "Sai từ loại ('a study' → 'a student')",
+          "Sai chia động từ & V-ing ('like watch' → 'enjoys watching')"
+        ],
+        "upgraded": "Currently a 19-year-old university student, An is not only warm-hearted and reliable but also easy-going. In her spare time, she is keen on watching animated films and going to the cinema with friends.",
+        "techniques": [
+          "Cụm phân từ rút gọn đầu câu (Currently a 19-year-old...)",
+          "Cấu trúc song song not only... but also... + be keen on + V-ing"
+        ]
+      },
+      {
+        "id": "wc-3",
+        "category": "Task 2 — Mở bài Discussion (Topic: Thuế ô tô & Giao thông)",
+        "weak": "Today traffic jam is very bad in Vietnam. Some people think taxing cars is good, some think it is bad. I will write about both.",
+        "issues": [
+          "Từ vựng quá đơn giản (very bad, good, bad)",
+          "Mở bài thiếu paraphrase"
+        ],
+        "upgraded": "Traffic congestion in major Vietnamese cities has become increasingly severe in recent years. While some argue that imposing heavy taxes on private cars is an effective solution to fund public transport, others worry about its financial burden. This essay will examine both sides before reaching a conclusion.",
+        "techniques": [
+          "Paraphrase: traffic jam → traffic congestion",
+          "Mệnh đề tương phản While..., ..."
+        ]
+      },
+      {
+        "id": "wc-4",
+        "category": "Task 2 — Lập luận Ưu điểm (Dùng mệnh đề quan hệ & kết quả)",
+        "weak": "High tax makes people drive less. Then the air is cleaner and fewer accidents happen.",
+        "issues": [
+          "Câu đơn rời rạc",
+          "Thiếu liên kết nhân – quả học thuật"
+        ],
+        "upgraded": "First and foremost, raising taxes on private vehicles would deter commuters from driving daily, which in turn significantly reduces both traffic accidents and harmful emissions.",
+        "techniques": [
+          "Mệnh đề quan hệ nối tiếp ', which in turn...'",
+          "Cụm động từ B2: deter someone from V-ing"
+        ]
+      },
+      {
+        "id": "wc-5",
+        "category": "Task 2 — Lập luận Công nghệ thay thế con người",
+        "weak": "Machines work faster than people so many workers will lose their jobs and become poor.",
+        "issues": [
+          "Diễn đạt thiếu trang trọng",
+          "Lặp từ đơn giản"
+        ],
+        "upgraded": "As automated machinery operates with greater speed and precision, the demand for manual labor is likely to decline sharply, leaving unskilled workers vulnerable to unemployment.",
+        "techniques": [
+          "Cụm tính từ B2: vulnerable to unemployment",
+          "Phân từ kết quả: leaving + O + Adj"
+        ]
+      },
+      {
+        "id": "wc-6",
+        "category": "Task 2 — Đưa Giải pháp (Problem–Solution)",
+        "weak": "The government should open classes to teach workers how to use new machines.",
+        "issues": [
+          "Câu đơn thuần, thiếu trang trọng"
+        ],
+        "upgraded": "To tackle this pressing issue, local authorities and vocational schools should launch targeted training programs so that manual workers can equip themselves with modern technical skills.",
+        "techniques": [
+          "Cụm mục đích trang trọng: To tackle this pressing issue, ...",
+          "Cấu trúc: equip oneself with + N"
+        ]
+      },
+      {
+        "id": "wc-7",
+        "category": "Task 2 — Tranh luận Đồ ăn nhanh (Opinion)",
+        "weak": "Fast food is not healthy, because it has lots of fat and salt. But busy people still eat it.",
+        "issues": [
+          "Không nên mở đầu câu bằng 'But' trong văn luận",
+          "Lặp cấu trúc đơn"
+        ],
+        "upgraded": "Although excessive consumption of fast food can lead to obesity and heart disease due to its high fat and sodium content, it remains an indispensable option for those with hectic schedules.",
+        "techniques": [
+          "Cấu trúc nhượng bộ Although..., ...",
+          "Từ vựng B2: excessive consumption, hectic schedules"
+        ]
+      },
+      {
+        "id": "wc-8",
+        "category": "Task 2 — Kết bài chuẩn 6.5+",
+        "weak": "In conclusion, playing computer games has good points and bad points. Parents must control children.",
+        "issues": [
+          "Từ vựng 'good points / bad points' mang tính văn nói",
+          "Kết bài cụt"
+        ],
+        "upgraded": "In conclusion, while computer games can sharpen children's problem-solving skills, their potential drawbacks cannot be overlooked. Therefore, it is crucial for parents to establish clear time limits and monitor game content carefully.",
+        "techniques": [
+          "Câu bị động phủ định: cannot be overlooked",
+          "Cấu trúc giả chủ ngữ: It is crucial for + O + to V"
+        ]
+      }
+    ],
+    "b2Templates": {
+      "task1": [
+        {
+          "label": "Mở bài thân mật 6+",
+          "phrases": [
+            "It was wonderful to hear from you again after such a long time.",
+            "I'm thrilled to hear about your news and couldn't wait to write back.",
+            "Apologies for the late reply—I've been completely snowed under with my final exams."
+          ]
+        },
+        {
+          "label": "Chuyển ý & Trả lời câu hỏi",
+          "phrases": [
+            "As you asked about..., let me tell you a bit more.",
+            "Regarding your question on..., I'd definitely recommend...",
+            "One thing I should mention is that..."
+          ]
+        },
+        {
+          "label": "Đề xuất & Kết thư",
+          "phrases": [
+            "Why don't we meet up this summer when I have a whole week off?",
+            "Please give my best regards to [Name] when you see him/her.",
+            "Drop me a line whenever you have a spare moment. Looking forward to catching up soon!"
+          ]
+        }
+      ],
+      "task2": [
+        {
+          "label": "Mở bài (Paraphrase + Thesis)",
+          "phrases": [
+            "In recent decades, [Topic] has become a matter of growing concern.",
+            "Opinions are divided on whether [A] or [B] is more beneficial.",
+            "This essay will analyze the underlying causes of this trend before proposing viable solutions."
+          ]
+        },
+        {
+          "label": "Thân bài (Lập luận & Ví dụ)",
+          "phrases": [
+            "First and foremost, it cannot be denied that...",
+            "A compelling example of this is that...",
+            "Turning to the opposite perspective, critics often point out that...",
+            "Consequently, this leads to a significant rise in..."
+          ]
+        },
+        {
+          "label": "Kết bài (Tóm tắt & Khuyến nghị)",
+          "phrases": [
+            "All things considered, while [A] offers undeniable merits, [B] poses serious challenges.",
+            "From my perspective, the benefits clearly outweigh the drawbacks provided that proper measures are taken."
+          ]
+        }
+      ]
+    }
+  },
+  "speakingModels": {
+    "1": {
+      "part1": [
+        {
+          "topic": "Walking",
+          "qa": [
+            {
+              "q": "Do you like walking? When and where do you walk?",
+              "a": "Yes, I really enjoy walking because it is both relaxing and great for my health. Usually, I go for a brisk walk around the park near my neighborhood every evening after work, and on weekends I sometimes walk along quiet tree-lined streets with my friends."
+            },
+            {
+              "q": "Do you think walking is important?",
+              "a": "Definitely. In today's busy world, people spend far too much time sitting in front of screens. Regular walking not only improves blood circulation and helps us stay in shape, but it also clears our minds and relieves daily stress."
+            },
+            {
+              "q": "Do you think walking in the countryside is better than walking in the city?",
+              "a": "In my opinion, walking in the countryside is much more enjoyable. Rural areas offer fresh air, peaceful scenery, and minimal traffic, whereas city streets are often crowded and polluted. However, city parks still provide a convenient option for urban residents."
+            }
+          ]
+        },
+        {
+          "topic": "Your eating habits",
+          "qa": [
+            {
+              "q": "Do you often eat healthy food?",
+              "a": "I try my best to maintain a balanced diet. On weekdays, I usually cook at home and include plenty of fresh vegetables, fruits, and lean protein like fish or eggs, while limiting sugary drinks and fried snacks."
+            },
+            {
+              "q": "What do you usually eat at school / at work?",
+              "a": "When I'm busy at work, I normally bring a homemade lunch box with rice, stir-fried greens, and grilled chicken. Occasionally, if I don't have time to prepare food, I eat at a clean local canteen nearby."
+            },
+            {
+              "q": "What is the unhealthiest food you can think of?",
+              "a": "I would say deep-fried fast food like crispy fried chicken and french fries combined with carbonated soda is among the unhealthiest choices, since they are packed with saturated fat, salt, and artificial additives."
+            }
+          ]
+        }
+      ],
+      "part2": "Well, if I were choosing a birthday gift for my close friend, I would definitely go for a book as the most meaningful and practical option.\n\nThere are two main reasons for my choice. Firstly, a carefully selected book shows that I genuinely understand my friend's interests and personality, and it is something they can keep as a lasting memory for years. On top of that, books are widely available and budget-friendly, offering countless genres ranging from inspiring novels to self-development.\n\nRegarding the other two alternatives, it cannot be denied that a music show ticket creates an exciting live experience, especially if my friend can see their favorite idol. However, concert schedules are fixed, so my friend might be busy on that date. As for a shopping coupon, although it offers great flexibility to choose whatever they want, it can sometimes feel impersonal—almost like giving cash rather than a thoughtful present.\n\nFor all the reasons mentioned above, a book is undoubtedly the best birthday gift.",
+      "part3": "Nowadays, low-cost aviation has transformed the way people travel, and I firmly believe that cheap air travel should continue to be promoted for several compelling reasons.\n\nFirst of all, affordable flights significantly reduce travelling costs. By cutting out unnecessary luxury services, budget airlines allow students and middle-income families to save up to 70 percent on airfare and explore new destinations that were once out of reach. Secondly, cheap air travel offers a remarkably flexible mode of transport. With frequent promotions and multiple daily departures, passengers can easily book quick weekend trips or adjust travel plans without breaking the bank. Another major benefit is creating business opportunities. Small companies and entrepreneurs can travel cost-effectively across regions to meet partners, attend trade fairs, and expand into new markets. In addition, from my own perspective, low-budget flights promote cultural exchange by bringing people from diverse backgrounds closer together.\n\nTo conclude, although budget airlines may have minor inconveniences like limited legroom, promoting affordable air travel brings tremendous benefits to tourism, business, and global connection.",
+      "followUp": [
+        {
+          "q": "Do you think that governments should encourage cheap flights?",
+          "a": "Yes, to a reasonable extent. Encouraging affordable domestic flights boosts local tourism, improves connectivity to remote areas, and stimulates economic growth, though governments should also ensure strict safety and environmental standards."
+        },
+        {
+          "q": "Are there any problems with low-cost air travel?",
+          "a": "There are a few common drawbacks, such as hidden extra charges for checked baggage or onboard meals, cramped seating with limited legroom, and strict non-refundable ticket policies."
+        },
+        {
+          "q": "Cheap air tickets should be offered on domestic flights or international flights?",
+          "a": "I think both are valuable, but prioritizing domestic flights first makes a bigger everyday impact because it helps families reunite easily and promotes domestic tourism, while international deals can support global trade."
+        }
+      ]
+    },
+    "2": {
+      "part1": [
+        {
+          "topic": "Weather",
+          "qa": [
+            {
+              "q": "What kind of weather do you like?",
+              "a": "I really love cool and slightly breezy autumn weather because it feels neither too scorching nor freezing. It is the ideal climate for outdoor walks and hanging out with friends."
+            },
+            {
+              "q": "Does weather affect your mood / feeling?",
+              "a": "Yes, quite a lot actually. On bright, sunny mornings, I instantly feel energetic and motivated to get things done. By contrast, prolonged grey or rainy days sometimes make me feel sluggish and a bit gloomy."
+            },
+            {
+              "q": "What do you usually do in hot / cold weather?",
+              "a": "When it gets extremely hot, I prefer staying indoors in air-conditioned spaces, drinking iced tea, or going swimming in the late afternoon. In cold weather, I love curling up at home with a warm drink and listening to music or reading a novel."
+            }
+          ]
+        },
+        {
+          "topic": "Your favorite childhood game",
+          "qa": [
+            {
+              "q": "What game(s) did you enjoy playing when you were a child?",
+              "a": "When I was a kid, my absolute favorite game was Hide and Seek, which I played almost every late afternoon after finishing homework."
+            },
+            {
+              "q": "Who did you play with?",
+              "a": "I usually played with the neighborhood children and my cousins right in the yard outside our houses. It was always full of laughter and excitement."
+            },
+            {
+              "q": "Did you need any skills to play the game?",
+              "a": "Even though the rules were simple, it still required quick observation, patience to stay quiet in a hiding spot, and good teamwork when helping friends."
+            }
+          ]
+        }
+      ],
+      "part2": "When planning my upcoming holiday, I would choose a sight-seeing holiday as the most enriching and memorable option for me.\n\nThere are two main reasons behind this decision. First of all, a sight-seeing trip allows me to visit iconic landmarks, admire local architecture, and truly immerse myself in a new culture and cuisine. Secondly, it offers a great balance between exploration and comfort—I can travel at a relaxed pace, take great photographs, and learn fascinating historical stories along the way.\n\nOf course, the other two choices have their own appeal. A beach holiday is wonderful for sunbathing, swimming, and escaping work stress; however, simply lying by the sea for several days can become repetitive after a while. Similarly, a climbing holiday sounds thrilling for adventure lovers who enjoy conquering peaks and camping, yet it requires intense physical fitness and carries higher safety risks in bad weather.\n\nAll things considered, a sight-seeing holiday suits me best for a fulfilling break.",
+      "part3": "Music is a universal language, and I strongly agree that music should be taught as a core subject in schools because of its profound benefits for students.\n\nTo begin with, music lessons can be remarkably relaxing. School schedules are often packed with demanding academic subjects like math and science, so singing or playing an instrument gives students a healthy emotional outlet to unwind and relieve exam stress. Furthermore, musical education significantly improves memory. Learning lyrics, melodies, and rhythms trains the brain to retain patterns, which directly boosts students' memorization skills in other subjects as well. In addition, early musical training helps develop language and reasoning abilities, as researchers have shown that processing musical notes strengthens the brain areas responsible for verbal expression and logical thinking. Beyond that, from my own point of view, music classes foster creativity and help young people appreciate diverse cultures.\n\nIn summary, integrating music into the school curriculum plays a vital role in nurturing both students' academic performance and emotional well-being.",
+      "followUp": [
+        {
+          "q": "Should children be encouraged to learn music early?",
+          "a": "Yes, definitely. Starting early helps children build confidence, develop better listening attention, and feel a strong sense of achievement while their brains are most receptive."
+        },
+        {
+          "q": "Do you agree that music can change people's moods / feelings?",
+          "a": "Absolutely. Gentle acoustic melodies can quickly calm us down when we are anxious, whereas upbeat, energetic songs can instantly lift our spirits before a workout or busy day."
+        },
+        {
+          "q": "How would life be like without music?",
+          "a": "A world without music would feel dull and emotionally empty. Without songs to celebrate joyful moments or comfort us during tough times, people would lose one of the richest ways to express their souls."
+        }
+      ]
+    },
+    "3": {
+      "part1": [
+        {
+          "topic": "Noise",
+          "qa": [
+            {
+              "q": "Do you like to live in a noisy place or a quiet place?",
+              "a": "I definitely prefer living in a quiet neighborhood. After a long, tiring day at work or university, coming home to a peaceful environment helps me concentrate on studying and get a good night's sleep."
+            },
+            {
+              "q": "What kind of noise disturbs you most?",
+              "a": "The noise that bothers me the most is constant traffic—especially loud honking horns and construction drilling early in the morning, because it is both sudden and impossible to ignore."
+            },
+            {
+              "q": "Does noise affect your health?",
+              "a": "Yes, prolonged exposure to excessive noise can be quite harmful. It not only causes headaches, irritation, and sleep disturbance, but over time it can even damage hearing and increase stress-related blood pressure."
+            }
+          ]
+        },
+        {
+          "topic": "Your favorite photograph",
+          "qa": [
+            {
+              "q": "What is your favorite photograph?",
+              "a": "My favorite photograph is a group picture of my whole family standing together on the beach during our summer holiday in Da Nang."
+            },
+            {
+              "q": "When was it taken?",
+              "a": "It was taken about two years ago right before sunset, which gave the photo a really warm, natural golden light."
+            },
+            {
+              "q": "What makes the photograph special to you?",
+              "a": "What makes it truly priceless is that everyone—from my grandparents to my younger cousins—is smiling genuinely. Whenever I look at it, it brings back happy memories and reminds me of how close we are."
+            }
+          ]
+        }
+      ],
+      "part2": "If I were deciding how to spend a relaxing evening, I would choose hanging out with friends as the best way to recharge.\n\nThere are two key reasons for my choice. Firstly, meeting friends in person—whether grabbing a cup of coffee or having dinner together—allows us to share genuine laughter, talk about our week, and strengthen our real-life relationships. Secondly, after staring at screens all day, going out and chatting face-to-face is a refreshing change of pace that immediately lifts my mood.\n\nAs for the other two options, reading books is certainly enriching and peaceful, especially right before bedtime, yet if I have already spent hours reading textbooks during the day, my eyes often feel too tired for more reading at night. Similarly, surfing the Internet is convenient for watching videos or checking news, but it often feels isolating and can easily waste hours without real relaxation.\n\nTherefore, spending the evening with close friends is clearly my top preference.",
+      "part3": "Making meaningful friendships is essential for a happy life, and there are several effective ways for people to build new social connections today.\n\nFirst of all, joining social events such as workshops, seminars, charity fairs, or community exhibitions gives people a natural opportunity to meet others in a positive setting. Simply striking up a conversation about the event makes breaking the ice much easier. Secondly, forming interest-based groups—like sports clubs, cooking classes, or book circles—is one of the most reliable methods, because members already share common passions and meet regularly. Another classic way is attending parties, whether they are birthday celebrations, weddings, or company year-end gatherings, where the relaxed atmosphere encourages people to mingle and introduce friends to one another. Besides these, from my own experience, volunteering for community projects also creates deep bonds because working together toward a meaningful goal builds instant trust.\n\nIn conclusion, staying open-minded and participating actively in shared activities is the key to forming lasting friendships.",
+      "followUp": [
+        {
+          "q": "Should people trust online friends? Why or why not?",
+          "a": "I think people should be cautious. Online friendships are great for connecting over shared hobbies and frequent chatting, and some do become real-life friends, but because people can hide their true identities online, we shouldn't share sensitive personal information too quickly."
+        },
+        {
+          "q": "What factors can contribute to a true friendship?",
+          "a": "A true friendship relies on mutual trust, honesty, being a good listener, and supporting one another during difficult times rather than just having fun together."
+        },
+        {
+          "q": "Which one is more important: family or friends?",
+          "a": "Both bring joy and support, though in different ways. Family ties are lifelong and unconditional by nature, while friends are the people we choose based on shared personality and interests—so ideally, we need both for a balanced life."
+        }
+      ]
+    },
+    "4": {
+      "part1": [
+        {
+          "topic": "Your favorite color",
+          "qa": [
+            {
+              "q": "What color(s) do you like most?",
+              "a": "My favorite color is forest green because it reminds me of nature, trees, and fresh air. It always gives me a calm and balanced feeling."
+            },
+            {
+              "q": "Do you care for colors when choosing clothes to wear?",
+              "a": "Yes, I pay quite close attention to color combinations. For work or formal occasions, I prefer neutral tones like white, navy, or beige, whereas on casual weekends I enjoy brighter shades."
+            },
+            {
+              "q": "Does color affect your mood / feeling?",
+              "a": "Definitely. Soft cool colors like light green and blue help me stay focused and relaxed while studying, while overly bright neon colors can feel distracting or tiring for the eyes."
+            }
+          ]
+        },
+        {
+          "topic": "Going to the library",
+          "qa": [
+            {
+              "q": "How often do you go to the library?",
+              "a": "I usually visit my university library about twice a week, especially during exam season when I need a quiet place to review."
+            },
+            {
+              "q": "What do you usually do in the library?",
+              "a": "Most of the time, I borrow reference books, read academic articles, and sit in the silent study zone to finish assignments without distractions."
+            },
+            {
+              "q": "Do you think that fewer people go to the library nowadays?",
+              "a": "Yes, to some extent. With high-speed Internet and e-books available on smartphones, many students prefer researching from home, though libraries are still popular as peaceful study spaces."
+            }
+          ]
+        }
+      ],
+      "part2": "When planning my upcoming birthday celebration, I think hosting the party at my house would be the absolute best choice.\n\nThere are two strong reasons for choosing an at-home party. First of all, my own home offers a warm, private, and cozy atmosphere where my family and closest friends can relax, play music, and chat without worrying about noise restrictions or closing hours. Secondly, celebrating at home allows much better budget management—we can prepare healthy, home-cooked dishes tailored to everyone's tastes and decorate the living room creatively.\n\nLooking at the other two suggestions, a fast-food restaurant is certainly affordable and convenient with quick service; however, it tends to be noisy, crowded, and limited to unhealthy fried menus. Meanwhile, a sit-down restaurant offers delicious chef-prepared meals and nice service, yet it can be quite expensive when inviting a large group and lacks personal privacy.\n\nFor these reasons, celebrating my birthday at home is definitely the most enjoyable option.",
+      "part3": "With urban waste growing rapidly, building more community recycling centers has become an urgent necessity that brings multiple environmental and economic benefits.\n\nFirst and foremost, recycling centers directly help reduce the size of landfills. By sorting paper, plastics, glass, and metals before disposal, communities prevent huge volumes of garbage from piling up and polluting soil and groundwater. Secondly, these facilities allow us to utilize waste products effectively. Instead of throwing away valuable raw materials, recycled items can be reprocessed into new goods, which cuts down production energy and reduces the demand for exploiting natural resources. Thirdly, establishing more recycling centers offers meaningful employment opportunities, creating steady jobs in waste collection, sorting, transport, and reprocessing. In addition, from my perspective, having visible recycling hubs nearby raises residents' environmental awareness and encourages greener daily habits.\n\nIn summary, expanding community recycling centers is a practical win-win strategy for both environmental protection and local economic development.",
+      "followUp": [
+        {
+          "q": "Are you aware of what recycling means?",
+          "a": "Yes, recycling means collecting and processing used materials—such as plastic bottles, paper, and aluminum—so they can be turned into new products rather than dumped into landfills."
+        },
+        {
+          "q": "Do you recycle as part of your everyday life?",
+          "a": "Yes, I try to sort recyclable bottles and cardboard separately at home, carry a reusable water bottle, and avoid single-use plastic bags whenever I go shopping."
+        },
+        {
+          "q": "Do you agree that everyone should reuse and recycle products?",
+          "a": "I completely agree. Protecting the environment is a shared responsibility; if every household reuses and recycles consistently, we can significantly reduce pollution and conserve natural resources for future generations."
+        }
+      ]
+    },
+    "5": {
+      "part1": [
+        {
+          "topic": "Parties",
+          "qa": [
+            {
+              "q": "Do you enjoy going to a party?",
+              "a": "Yes, I enjoy attending small, cozy parties with close friends or family because they are great opportunities to unwind, catch up, and celebrate special milestones together."
+            },
+            {
+              "q": "What do you usually do at a party?",
+              "a": "Usually, we share delicious homemade or buffet dishes, play lighthearted group games, sing karaoke, and take plenty of photos to capture the moment."
+            },
+            {
+              "q": "On what occasions do you hold a party?",
+              "a": "In my family, we often organize gatherings for birthdays, Tet holiday, wedding anniversaries, or when someone achieves something big like graduating from university."
+            }
+          ]
+        },
+        {
+          "topic": "Your city",
+          "qa": [
+            {
+              "q": "Which part of the city do you like best?",
+              "a": "My favorite part of the city is the riverside park area downtown because it has wide shady walkways, green lawns, and a refreshing breeze in the evening."
+            },
+            {
+              "q": "Why do you like it?",
+              "a": "I love it because it blends modern convenience with peaceful natural scenery—it's a great place where local residents jog, chat, and enjoy cultural events on weekends."
+            },
+            {
+              "q": "Are there any changes you would like to make to the place?",
+              "a": "If I could improve one thing, I would add more public trash bins, dedicated cycling lanes, and better public transport connections so fewer motorbikes crowd the streets nearby."
+            }
+          ]
+        }
+      ],
+      "part2": "If I were planning to buy an authentic brand-name watch, I would strongly prefer shopping in a mall rather than ordering online or by phone.\n\nThere are two main reasons for this choice. First of all, buying a valuable item like a brand watch in person allows me to physically touch the material, check the craftsmanship, and try it on my wrist to ensure the size and style truly suit me. Secondly, an official mall store offers face-to-face consultation with knowledgeable staff, guaranteed authenticity, and reliable after-sales warranty service right on the spot.\n\nIn contrast, placing an order through a website is certainly fast and convenient for comparing prices or hunting seasonal discounts, yet it is hard to verify product quality from photos alone, and shipping risks can be stressful for high-value items. Similarly, calling over the phone lets you hear a reassuring human voice and place an order quickly, but you still cannot visually inspect the watch before paying.\n\nOverall, visiting an authorized store in a mall gives me the highest confidence and satisfaction.",
+      "part3": "Success means different things to different people, yet there are several fundamental factors that consistently help individuals achieve their goals in life.\n\nFirst and foremost, education and practical skills form the essential foundation. Staying knowledgeable and continuously upgrading professional skills equips people to solve complex problems, avoid costly mistakes, and perform effectively in competitive workplaces. Secondly, having a clear vision gives life direction. People with strong vision can anticipate upcoming challenges, set realistic long-term plans, and break huge ambitions down into achievable steps. Thirdly, passion serves as the fuel that keeps us going. Without genuine enthusiasm for what we do, it is very easy to give up when facing setbacks; passion helps us stay consistent and enjoy the learning journey. Moreover, in my personal view, perseverance and self-discipline are equally crucial—because talent alone means little without hard work and determination.\n\nTo conclude, combining solid knowledge, clear vision, passion, and persistence is the surest pathway to lasting success.",
+      "followUp": [
+        {
+          "q": "Why is money the most common way of judging success?",
+          "a": "Mainly because financial wealth is visible and easy to measure—a high income often reflects career achievement, provides comfort and security, and enables people to support their families or donate to charity."
+        },
+        {
+          "q": "Is your idea of success the same as your parents' idea of success?",
+          "a": "Not completely. My parents' generation tends to define success through financial stability, home ownership, and a secure long-term job, whereas I also value work-life balance, personal fulfillment, and making positive contributions to my community."
+        },
+        {
+          "q": "Does luck play a part in success?",
+          "a": "Luck can certainly open unexpected doors or create timely opportunities, so it plays a supporting role. However, as the saying goes, luck favors the prepared mind—without hard work and skill, people cannot turn lucky chances into lasting success."
+        }
+      ]
+    }
+  },
+  "hardStarterPack": [
+    {
+      "testId": 1,
+      "passage": 1,
+      "q": 3
+    },
+    {
+      "testId": 1,
+      "passage": 1,
+      "q": 9
+    },
+    {
+      "testId": 1,
+      "passage": 2,
+      "q": 12
+    },
+    {
+      "testId": 1,
+      "passage": 2,
+      "q": 14
+    },
+    {
+      "testId": 1,
+      "passage": 3,
+      "q": 25
+    },
+    {
+      "testId": 1,
+      "passage": 3,
+      "q": 28
+    },
+    {
+      "testId": 1,
+      "passage": 3,
+      "q": 30
+    },
+    {
+      "testId": 1,
+      "passage": 4,
+      "q": 33
+    },
+    {
+      "testId": 1,
+      "passage": 4,
+      "q": 38
+    },
+    {
+      "testId": 1,
+      "passage": 4,
+      "q": 40
+    },
+    {
+      "testId": 2,
+      "passage": 1,
+      "q": 5
+    },
+    {
+      "testId": 2,
+      "passage": 2,
+      "q": 19
+    },
+    {
+      "testId": 2,
+      "passage": 2,
+      "q": 20
+    },
+    {
+      "testId": 2,
+      "passage": 3,
+      "q": 27
+    },
+    {
+      "testId": 2,
+      "passage": 3,
+      "q": 30
+    },
+    {
+      "testId": 2,
+      "passage": 4,
+      "q": 35
+    },
+    {
+      "testId": 2,
+      "passage": 4,
+      "q": 38
+    },
+    {
+      "testId": 2,
+      "passage": 4,
+      "q": 39
+    },
+    {
+      "testId": 2,
+      "passage": 4,
+      "q": 40
+    },
+    {
+      "testId": 3,
+      "passage": 1,
+      "q": 2
+    },
+    {
+      "testId": 3,
+      "passage": 1,
+      "q": 6
+    },
+    {
+      "testId": 3,
+      "passage": 1,
+      "q": 8
+    },
+    {
+      "testId": 3,
+      "passage": 1,
+      "q": 9
+    },
+    {
+      "testId": 3,
+      "passage": 2,
+      "q": 11
+    },
+    {
+      "testId": 3,
+      "passage": 2,
+      "q": 12
+    },
+    {
+      "testId": 3,
+      "passage": 3,
+      "q": 24
+    },
+    {
+      "testId": 3,
+      "passage": 3,
+      "q": 30
+    },
+    {
+      "testId": 3,
+      "passage": 4,
+      "q": 36
+    },
+    {
+      "testId": 3,
+      "passage": 4,
+      "q": 40
+    },
+    {
+      "testId": 4,
+      "passage": 3,
+      "q": 28
+    },
+    {
+      "testId": 4,
+      "passage": 3,
+      "q": 30
+    },
+    {
+      "testId": 4,
+      "passage": 4,
+      "q": 39
+    },
+    {
+      "testId": 4,
+      "passage": 4,
+      "q": 40
+    },
+    {
+      "testId": 5,
+      "passage": 3,
+      "q": 28
+    },
+    {
+      "testId": 5,
+      "passage": 3,
+      "q": 30
+    },
+    {
+      "testId": 5,
+      "passage": 4,
+      "q": 38
+    },
+    {
+      "testId": 5,
+      "passage": 4,
+      "q": 40
+    }
+  ]
+}

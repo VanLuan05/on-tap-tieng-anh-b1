@@ -1,4 +1,4 @@
-import { MicStudio, drawIdleWave } from './audio.js';
+import { MicStudio, drawIdleWave, speakEnglish, stopSpeech } from './audio.js';
 import { countWords, escapeHtml, formatTime, saveState, showToast } from './state.js';
 
 export function renderMindmapHtml(mm) {
@@ -17,13 +17,14 @@ export function renderMindmapHtml(mm) {
 }
 
 export function renderSpeakingView(root, ctx) {
-  const { data, extraData, handbookData, state } = ctx;
+  const { data, extraData, handbookData, boostData, state } = ctx;
   let sourceMode = 'collections'; // 'collections' | 'extras'
   let testId = ctx.params?.testId || 1;
   let partNum = 1; // 1 | 2 | 3
   let extraPart = 1;
   let extraIdx = 0;
   let showIdeas = false;
+  let showBand6Model = false;
   let showTemplates = false;
 
   // Phase timer: Part 1 -> 180s speak; Part 2 -> 60s prep + 180s speak; Part 3 -> 60s prep + 240s speak
@@ -75,6 +76,7 @@ export function renderSpeakingView(root, ctx) {
 
   function cleanup() {
     stopPhaseTimer();
+    stopSpeech();
     mic.stop();
   }
 
@@ -82,6 +84,82 @@ export function renderSpeakingView(root, ctx) {
     const test = data.collections.find(c => c.id === testId) || data.collections[0];
     const sp = test.speaking;
     const savedScore = state.stats.speakingSelfScores[`c${testId}`] ?? 5.5;
+    const b6Model = boostData?.speakingModels?.[String(testId)] || null;
+    const b6SpeechMap = {};
+    let band6Html = '';
+
+    if (sourceMode === 'collections' && b6Model) {
+      if (partNum === 1) {
+        band6Html = `
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+            <strong style="color:var(--green-800);">Bài nói mẫu Band 6.5–7.0 • Part 1 (Có giải thích &amp; từ nối tự nhiên)</strong>
+            <button id="s-b6-stop" class="btn btn-xs" type="button">⏹ Dừng giọng đọc</button>
+          </div>
+          ${(b6Model.part1 || []).map((t, ti) => `
+            <div style="margin-top:8px;">
+              <strong class="small" style="color:var(--green-700);">Chủ đề: ${escapeHtml(t.topic)}</strong>
+              ${(t.qa || []).map((item, qi) => {
+                const key = `p1-${ti}-${qi}`;
+                b6SpeechMap[key] = item.a;
+                return `
+                  <div style="margin-top:6px;padding:8px 10px;background:#fff;border:1px solid var(--border);border-radius:8px;">
+                    <div class="small"><strong>Q:</strong> ${escapeHtml(item.q)}</div>
+                    <div class="small" style="margin-top:4px;line-height:1.55;"><strong>Mẫu 6.5+:</strong> ${escapeHtml(item.a)}</div>
+                    <div class="pill-group" style="margin-top:6px;">
+                      <button class="btn btn-xs" data-b6-say="${key}" data-rate="0.85" type="button">🔊 Nghe chậm (0.85x)</button>
+                      <button class="btn btn-xs btn-soft" data-b6-say="${key}" data-rate="1.0" type="button">🔊 Nghe chuẩn (1.0x)</button>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          `).join('')}
+        `;
+      } else if (partNum === 2) {
+        b6SpeechMap.p2 = b6Model.part2 || '';
+        band6Html = `
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+            <strong style="color:var(--green-800);">Bài nói mẫu Band 6.5–7.0 • Part 2 (Lập luận &amp; phản biện 2 lựa chọn còn lại)</strong>
+            <div class="pill-group">
+              <button class="btn btn-xs" data-b6-say="p2" data-rate="0.85" type="button">🔊 Nghe 0.85x</button>
+              <button class="btn btn-xs btn-soft" data-b6-say="p2" data-rate="1.0" type="button">🔊 Nghe 1.0x</button>
+              <button id="s-b6-stop" class="btn btn-xs" type="button">⏹ Dừng</button>
+            </div>
+          </div>
+          <p class="small" style="margin:0;line-height:1.65;white-space:pre-line;">${escapeHtml(b6Model.part2 || '')}</p>
+        `;
+      } else {
+        b6SpeechMap.p3 = b6Model.part3 || '';
+        band6Html = `
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+            <strong style="color:var(--green-800);">Bài nói mẫu Band 6.5–7.0 • Part 3 (Triển khai 3 nhánh + Your own idea + Follow-up)</strong>
+            <div class="pill-group">
+              <button class="btn btn-xs" data-b6-say="p3" data-rate="0.85" type="button">🔊 Nghe 0.85x</button>
+              <button class="btn btn-xs btn-soft" data-b6-say="p3" data-rate="1.0" type="button">🔊 Nghe 1.0x</button>
+              <button id="s-b6-stop" class="btn btn-xs" type="button">⏹ Dừng</button>
+            </div>
+          </div>
+          <p class="small" style="margin:0 0 10px;line-height:1.65;white-space:pre-line;">${escapeHtml(b6Model.part3 || '')}</p>
+          ${(b6Model.followUp || []).length ? `
+            <strong class="small" style="color:var(--green-700);">Trả lời mẫu câu hỏi mở rộng (Follow-up Questions):</strong>
+            ${(b6Model.followUp || []).map((item, fi) => {
+              const key = `fu-${fi}`;
+              b6SpeechMap[key] = item.a;
+              return `
+                <div style="margin-top:6px;padding:8px 10px;background:#fff;border:1px solid var(--border);border-radius:8px;">
+                  <div class="small"><strong>Q:</strong> ${escapeHtml(item.q)}</div>
+                  <div class="small" style="margin-top:4px;line-height:1.55;"><strong>Mẫu 6.5+:</strong> ${escapeHtml(item.a)}</div>
+                  <div class="pill-group" style="margin-top:6px;">
+                    <button class="btn btn-xs" data-b6-say="${key}" data-rate="0.85" type="button">🔊 Nghe 0.85x</button>
+                    <button class="btn btn-xs btn-soft" data-b6-say="${key}" data-rate="1.0" type="button">🔊 Nghe 1.0x</button>
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          ` : ''}
+        `;
+      }
+    }
 
     let promptHtml = '';
     let ideasHtml = '';
@@ -213,10 +291,12 @@ export function renderSpeakingView(root, ctx) {
 
           <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;">
             <button id="s-ideas-btn" class="btn btn-sm ${showIdeas ? 'btn-soft' : ''}" type="button">${showIdeas ? 'Ẩn gợi ý ý tưởng' : 'Xem gợi ý & Bài mẫu'}</button>
+            ${sourceMode === 'collections' && b6Model ? `<button id="s-b6-btn" class="btn btn-sm ${showBand6Model ? 'btn-soft' : ''}" type="button">${showBand6Model ? 'Ẩn Bài mẫu 6.5+' : 'Bài mẫu 6.5+ (Có âm thanh)'}</button>` : ''}
             <button id="s-tpl-btn" class="btn btn-sm ${showTemplates ? 'btn-soft' : ''}" type="button">${showTemplates ? 'Ẩn Useful Language' : 'Khung Useful Language'}</button>
           </div>
 
           ${showIdeas ? `<div class="card-subtle" style="margin-top:12px;">${ideasHtml}</div>` : ''}
+          ${sourceMode === 'collections' && showBand6Model && b6Model ? `<div class="card-subtle" style="margin-top:12px;border-left:3px solid var(--green-700);">${band6Html}</div>` : ''}
           ${showTemplates ? `
             <div class="card-subtle" style="margin-top:12px;">
               <strong style="color:var(--green-800);">${escapeHtml(activeGuide.part)}</strong>
@@ -293,13 +373,14 @@ export function renderSpeakingView(root, ctx) {
     if (canvas && !mic.isRecording) drawIdleWave(canvas);
 
     root.querySelectorAll('[data-test]').forEach(b => {
-      b.onclick = () => { sourceMode = 'collections'; testId = Number(b.dataset.test); showIdeas = false; render(); };
+      b.onclick = () => { stopSpeech(); sourceMode = 'collections'; testId = Number(b.dataset.test); showIdeas = false; render(); };
     });
     const exBtn = root.querySelector('#s-go-extras');
-    if (exBtn) exBtn.onclick = () => { sourceMode = 'extras'; extraIdx = 0; showIdeas = false; render(); };
+    if (exBtn) exBtn.onclick = () => { stopSpeech(); sourceMode = 'extras'; extraIdx = 0; showIdeas = false; render(); };
 
     root.querySelectorAll('[data-part]').forEach(b => {
       b.onclick = () => {
+        stopSpeech();
         const p = Number(b.dataset.part);
         if (sourceMode === 'collections') partNum = p;
         else { extraPart = p; extraIdx = 0; }
@@ -315,6 +396,16 @@ export function renderSpeakingView(root, ctx) {
     });
 
     root.querySelector('#s-ideas-btn').onclick = () => { showIdeas = !showIdeas; render(); };
+    const b6Btn = root.querySelector('#s-b6-btn');
+    if (b6Btn) b6Btn.onclick = () => { if (showBand6Model) stopSpeech(); showBand6Model = !showBand6Model; render(); };
+    root.querySelectorAll('[data-b6-say]').forEach(btn => {
+      btn.onclick = () => {
+        const text = b6SpeechMap[btn.dataset.b6Say];
+        if (text) speakEnglish(text, Number(btn.dataset.rate) || 0.95);
+      };
+    });
+    const b6Stop = root.querySelector('#s-b6-stop');
+    if (b6Stop) b6Stop.onclick = () => stopSpeech();
     root.querySelector('#s-tpl-btn').onclick = () => { showTemplates = !showTemplates; render(); };
 
     root.querySelector('#s-start-timer').onclick = () => {

@@ -312,6 +312,12 @@ export function renderListeningView(root, ctx) {
                     `;
                   }).join('')}
                 </div>
+                ${submitted && q.explainVi ? `
+                  <div class="explain-box">
+                    <strong>Giải thích:</strong> ${escapeHtml(q.explainVi)}
+                    ${q.evidence ? `<div class="explain-quote">“${escapeHtml(q.evidence)}”</div>` : ''}
+                  </div>
+                ` : ''}
               </div>
             `;
           }).join('')}
