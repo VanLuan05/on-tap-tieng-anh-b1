@@ -99,8 +99,8 @@ export function renderWritingView(root, ctx) {
             <p style="margin-top:0;"><strong>${escapeHtml(tObj.context)}</strong></p>
             <div class="insert-box" style="font-style:normal;white-space:pre-line;">${escapeHtml(tObj.sourceEmail)}</div>
             <p><em>${escapeHtml(tObj.instruction)}</em></p>
-            <div class="card-subtle" style="margin-top:14px;">
-              <strong style="font-size:13.5px;color:var(--green-800);">Checklist các ý bắt buộc (Task Fulfillment):</strong>
+            <div class="card-indigo" style="margin-top:14px;">
+              <strong style="font-size:13.5px;color:var(--indigo-800);">Checklist các ý bắt buộc (Task Fulfillment):</strong>
               <div style="margin-top:8px;">
                 ${tObj.checklist.map((item, idx) => {
                   const ck = `${testId}-t1-${idx}`;
@@ -115,14 +115,14 @@ export function renderWritingView(root, ctx) {
             </div>
           ` : `
             <div class="insert-box" style="font-style:normal;white-space:pre-line;">${escapeHtml(tObj.prompt)}</div>
-            <div class="card-subtle small">
-              <strong>Lưu ý Task 2:</strong> Cần chia rõ <em>Introduction → Body 1 → Body 2 → Conclusion</em>, kèm lý do và ví dụ minh họa cụ thể. Task 2 chiếm <strong>2/3 tổng điểm Writing</strong>!
+            <div class="card-amber small">
+              <strong style="color:var(--amber-800);">Lưu ý Task 2:</strong> Cần chia rõ <em>Introduction → Body 1 → Body 2 → Conclusion</em>, kèm lý do và ví dụ minh họa cụ thể. Task 2 chiếm <strong>2/3 tổng điểm Writing</strong>!
             </div>
           `}
 
           ${showTemplates ? `
-            <div class="card-subtle" style="margin-top:14px;">
-              <strong style="color:var(--green-800);">Khung cấu trúc &amp; Mẫu câu (Writing skills.pptx):</strong>
+            <div class="card-indigo" style="margin-top:14px;">
+              <strong style="color:var(--indigo-800);">Khung cấu trúc &amp; Mẫu câu (Writing skills.pptx):</strong>
               ${taskKey === 'task1' ? `
                 <ul class="small" style="margin:8px 0;padding-left:18px;">
                   ${handbookData.writingGuide.letterStructure.map(s => `<li>${escapeHtml(s)}</li>`).join('')}
@@ -163,16 +163,16 @@ export function renderWritingView(root, ctx) {
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-top:10px;">
             <div class="pill-group">
               <button id="w-save-btn" class="btn btn-primary btn-sm" type="button">Lưu bài nháp</button>
-              <button id="w-analyze-btn" class="btn btn-soft btn-sm" type="button">${showAnalysis ? 'Ẩn phân tích' : 'Kiểm tra & Phân tích bài'}</button>
+              <button id="w-analyze-btn" class="btn btn-soft-indigo btn-sm" type="button">${showAnalysis ? 'Ẩn phân tích' : 'Kiểm tra & Phân tích bài'}</button>
             </div>
             <button id="w-clear-btn" class="btn btn-xs btn-danger-outline" type="button">Xóa trắng</button>
           </div>
 
           ${showAnalysis ? `
-            <div class="card-subtle" style="margin-top:14px;">
+            <div class="card-indigo" style="margin-top:14px;">
               <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-                <strong style="color:var(--green-800);">Đánh giá tự động &amp; Mức sẵn sàng 6+:</strong>
-                <span class="badge">${escapeHtml(analysis.estTier)}</span>
+                <strong style="color:var(--indigo-800);">Đánh giá tự động &amp; Mức sẵn sàng 6+:</strong>
+                <span class="badge badge-indigo">${escapeHtml(analysis.estTier)}</span>
               </div>
               <div class="meter-track"><div class="meter-fill" style="width:${Math.round((analysis.b2ScorePts / 6) * 100)}%"></div></div>
               <div class="grid-2" style="margin-top:10px;gap:10px;">
@@ -197,13 +197,13 @@ export function renderWritingView(root, ctx) {
                 </div>
               </div>
               <div style="margin-top:10px;text-align:right;">
-                <button id="w-jump-clinic" class="btn btn-xs btn-soft" type="button">Mở phòng luyện nâng cấp câu Band 4 → 6+ →</button>
+                <button id="w-jump-clinic" class="btn btn-xs btn-soft-amber" type="button">Mở phòng luyện nâng cấp câu Band 4 → 6+ →</button>
               </div>
             </div>
           ` : ''}
 
           <div class="card-subtle" style="margin-top:14px;">
-            <strong style="font-size:13.5px;color:var(--green-800);">Tự chấm &amp; Tính điểm tổng Writing — Đề ${testId}:</strong>
+            <strong style="font-size:13.5px;color:var(--indigo-800);">Tự chấm &amp; Tính điểm tổng Writing — Đề ${testId}:</strong>
             <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:8px;">
               <label class="small">Task 1 (1/3):
                 <select id="w-score-1" style="padding:4px 8px;border:1px solid var(--border-strong);border-radius:6px;background:#fff;">
@@ -215,7 +215,7 @@ export function renderWritingView(root, ctx) {
                   ${[0,1,2,3,3.5,4,4.5,5,5.5,6,6.5,7,7.5,8,8.5,9,9.5,10].map(v => `<option value="${v}" ${v == t2Score ? 'selected' : ''}>${v}</option>`).join('')}
                 </select>
               </label>
-              <span class="badge">Tổng Writing: ${totalW} / 10</span>
+              <span class="badge badge-indigo">Tổng Writing: ${totalW} / 10</span>
             </div>
           </div>
         </div>
@@ -252,11 +252,12 @@ export function renderWritingView(root, ctx) {
       ${extraTab === 'sample' ? `
         <div class="grid-2">
           <div class="card">
-            <span class="badge">Đề bài Task 1 (Writing skills.pptx)</span>
+            <span class="badge badge-indigo">Đề bài Task 1 (Writing skills.pptx)</span>
             <div class="insert-box" style="margin-top:10px;font-style:normal;white-space:pre-line;">${escapeHtml(sample.task1Prompt)}</div>
             <h3 style="font-size:15px;margin:14px 0 8px;color:var(--danger);">${escapeHtml(sample.band4Sample.label)}</h3>
             <div class="model-box" style="border-color:var(--danger-border);background:#fffafa;">${escapeHtml(sample.band4Sample.text)}</div>
             <h4 style="font-size:14px;margin:14px 0 8px;">Nhận xét của giám khảo (Rater's Comments):</h4>
+            <div class="table-wrap">
             <table class="clean-table">
               <thead><tr><th>Tiêu chí</th><th>Band</th><th>Nhận xét chi tiết</th></tr></thead>
               <tbody>
@@ -265,6 +266,7 @@ export function renderWritingView(root, ctx) {
                 `).join('')}
               </tbody>
             </table>
+            </div>
           </div>
           <div class="card">
             <span class="badge">So sánh với bài triển khai ý đầy đủ</span>

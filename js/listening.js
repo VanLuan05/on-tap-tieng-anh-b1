@@ -249,28 +249,28 @@ export function renderListeningView(root, ctx) {
                   <strong>Kết quả phần này: ${correctCount} / ${visibleQs.length} câu đúng</strong>
                   ${partFilter === 'all' ? `<div class="small muted">Quy đổi VSTEP: <strong style="color:var(--green-700);font-size:16px;">${rawToVstepScore(fullCorrectCount, 35)} / 10</strong></div>` : ''}
                 </div>
-                <span class="badge">${Math.round((correctCount / visibleQs.length) * 100)}%</span>
+                <span class="badge badge-blue">${Math.round((correctCount / visibleQs.length) * 100)}%</span>
               </div>
             </div>
           ` : ''}
 
           ${showScript ? `
             <div>
-              <h3 style="font-size:15px;margin:0 0 10px;color:var(--green-800);">Lời thoại (Tapescript) — Đề ${testId}</h3>
+              <h3 style="font-size:15px;margin:0 0 10px;color:var(--blue-800);">Lời thoại (Tapescript) — Đề ${testId}</h3>
               ${visibleGroups.map(g => {
                 const label = g.qNums.length === 1 ? `Câu ${g.qNums[0]}` : `Câu ${g.qNums[0]}–${g.qNums[g.qNums.length - 1]}`;
                 const scriptTxt = test.listening.scripts[g.group] || 'Chưa có lời thoại.';
                 return `
                   <div style="margin-bottom:12px;">
-                    <div class="badge" style="margin-bottom:6px;">${label}</div>
+                    <div class="badge badge-blue" style="margin-bottom:6px;">${label}</div>
                     <div class="transcript-box">${escapeHtml(scriptTxt)}</div>
                   </div>
                 `;
               }).join('')}
             </div>
           ` : `
-            <div class="card-subtle">
-              <strong>Mẹo làm bài VSTEP Listening:</strong>
+            <div class="card-blue">
+              <strong style="color:var(--blue-800);">Mẹo làm bài VSTEP Listening:</strong>
               <ul class="small muted" style="margin:8px 0 0;padding-left:18px;">
                 <li>Part 1: Đọc nhanh từ khóa ở 4 đáp án (Who, Why, Where, Con số) trước khi đoạn thông báo phát.</li>
                 <li>Part 2: Các câu hỏi thường xuất hiện tuần tự theo diễn biến hội thoại giữa Man &amp; Woman.</li>

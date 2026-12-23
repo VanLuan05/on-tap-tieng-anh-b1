@@ -26,7 +26,7 @@ export function renderHandbookView(root, ctx) {
 
       ${activeTab === 'overview' ? `
         <div class="card" style="margin-bottom:18px;">
-          <span class="badge">${escapeHtml(overview.source)}</span>
+          <span class="badge badge-blue">${escapeHtml(overview.source)}</span>
           <h2 style="font-size:18px;margin:10px 0 8px;">${escapeHtml(overview.title)}</h2>
           <p style="margin:0 0 12px;">${escapeHtml(overview.definition)}</p>
           <div class="grid-2">
@@ -36,11 +36,17 @@ export function renderHandbookView(root, ctx) {
                 ${overview.whoShouldTake.map(x => `<li>${escapeHtml(x)}</li>`).join('')}
               </ul>
             </div>
-            <div class="card-subtle">
-              <strong>Công thức &amp; Quy đổi bậc:</strong>
+            <div class="card-indigo">
+              <strong style="color:var(--indigo-800);">Công thức &amp; Quy đổi bậc:</strong>
               <p class="small" style="margin:6px 0 10px;">${escapeHtml(overview.scoringRule)}</p>
               <div class="pill-group">
-                ${overview.levels.map(lv => `<span class="badge ${lv.highlight ? '' : 'badge-muted'}">${escapeHtml(lv.level)}: ${escapeHtml(lv.range)}</span>`).join('')}
+                ${overview.levels.map(lv => {
+                  let cls = 'badge-muted';
+                  if (lv.highlight) cls = '';
+                  else if (lv.level.includes('B2')) cls = 'badge-indigo';
+                  else if (lv.level.includes('C1')) cls = 'badge-amber';
+                  return `<span class="badge ${cls}">${escapeHtml(lv.level)}: ${escapeHtml(lv.range)}</span>`;
+                }).join('')}
               </div>
             </div>
           </div>
@@ -48,6 +54,7 @@ export function renderHandbookView(root, ctx) {
 
         <div class="card">
           <h2 style="font-size:17px;margin:0 0 12px;">Cấu trúc 4 kỹ năng bài thi VSTEP B1</h2>
+          <div class="table-wrap">
           <table class="clean-table">
             <thead>
               <tr><th>Kỹ năng</th><th>Thời gian</th><th>Cấu trúc phần</th><th>Số lượng &amp; Yêu cầu</th><th>Cách tính điểm</th></tr>
@@ -64,17 +71,18 @@ export function renderHandbookView(root, ctx) {
               `).join('')}
             </tbody>
           </table>
+          </div>
         </div>
       ` : ''}
 
       ${activeTab === 'rules' ? `
         <div class="card">
-          <span class="badge">${escapeHtml(examDayRules.source)}</span>
+          <span class="badge badge-blue">${escapeHtml(examDayRules.source)}</span>
           <h2 style="font-size:18px;margin:10px 0 14px;">${escapeHtml(examDayRules.title)}</h2>
           <div class="grid-2">
             ${examDayRules.steps.map(st => `
-              <div class="card-subtle">
-                <strong style="color:var(--green-800);">${escapeHtml(st.step)}</strong>
+              <div class="card-blue">
+                <strong style="color:var(--blue-800);">${escapeHtml(st.step)}</strong>
                 <ul class="small" style="margin:8px 0 0;padding-left:18px;">
                   ${st.details.map(d => `<li style="margin-bottom:4px;">${escapeHtml(d)}</li>`).join('')}
                 </ul>
@@ -86,11 +94,11 @@ export function renderHandbookView(root, ctx) {
 
       ${activeTab === 'reading-listening' ? `
         <div class="card" style="margin-bottom:18px;">
-          <h2 style="font-size:18px;margin:0 0 12px;">${escapeHtml(listeningGuide.title)}</h2>
+          <h2 style="font-size:18px;margin:0 0 12px;color:var(--blue-800);">${escapeHtml(listeningGuide.title)}</h2>
           <div class="grid-3">
             ${listeningGuide.parts.map(pt => `
-              <div class="card-subtle">
-                <strong style="color:var(--green-800);">${escapeHtml(pt.part)}</strong>
+              <div class="card-blue">
+                <strong style="color:var(--blue-800);">${escapeHtml(pt.part)}</strong>
                 <p class="small muted" style="margin:4px 0 8px;">${escapeHtml(pt.desc)}</p>
                 <ul class="small" style="margin:0;padding-left:18px;">
                   ${pt.tips.map(t => `<li style="margin-bottom:4px;">${escapeHtml(t)}</li>`).join('')}
@@ -117,10 +125,10 @@ export function renderHandbookView(root, ctx) {
               </div>
             `).join('')}
           </div>
-          <div class="card-subtle" style="margin-top:14px;">
-            <strong>6 Kỹ thuật Paraphrase cần nhớ khi đọc đáp án:</strong>
+          <div class="card-indigo" style="margin-top:14px;">
+            <strong style="color:var(--indigo-800);">6 Kỹ thuật Paraphrase cần nhớ khi đọc đáp án:</strong>
             <div class="pill-group" style="margin-top:8px;">
-              ${readingGuide.paraphraseTips.map(t => `<span class="badge">${escapeHtml(t)}</span>`).join('')}
+              ${readingGuide.paraphraseTips.map(t => `<span class="badge badge-indigo">${escapeHtml(t)}</span>`).join('')}
             </div>
           </div>
         </div>
@@ -129,17 +137,17 @@ export function renderHandbookView(root, ctx) {
       ${activeTab === 'writing-speaking' ? `
         <div class="grid-2">
           <div class="card">
-            <span class="badge">${escapeHtml(writingGuide.source)}</span>
-            <h2 style="font-size:18px;margin:10px 0 10px;">${escapeHtml(writingGuide.title)}</h2>
+            <span class="badge badge-indigo">${escapeHtml(writingGuide.source)}</span>
+            <h2 style="font-size:18px;margin:10px 0 10px;color:var(--indigo-800);">${escapeHtml(writingGuide.title)}</h2>
             <p class="small" style="margin:0 0 10px;"><strong>Phân bổ thời gian:</strong> ${escapeHtml(writingGuide.timePlanTask1)}</p>
-            <div class="card-subtle" style="margin-bottom:10px;">
-              <strong>Cấu trúc Thư thân mật (Task 1):</strong>
+            <div class="card-indigo" style="margin-bottom:10px;">
+              <strong style="color:var(--indigo-800);">Cấu trúc Thư thân mật (Task 1):</strong>
               <ul class="small" style="margin:6px 0 0;padding-left:18px;">
                 ${writingGuide.letterStructure.map(x => `<li>${escapeHtml(x)}</li>`).join('')}
               </ul>
             </div>
-            <div class="card-subtle" style="margin-bottom:10px;">
-              <strong>Cấu trúc Bài luận (Task 2):</strong>
+            <div class="card-indigo" style="margin-bottom:10px;">
+              <strong style="color:var(--indigo-800);">Cấu trúc Bài luận (Task 2):</strong>
               <ul class="small" style="margin:6px 0 0;padding-left:18px;">
                 ${writingGuide.task2Structure.map(x => `<li>${escapeHtml(x)}</li>`).join('')}
               </ul>
@@ -153,11 +161,11 @@ export function renderHandbookView(root, ctx) {
           </div>
 
           <div class="card">
-            <span class="badge">${escapeHtml(speakingGuide.source)}</span>
-            <h2 style="font-size:18px;margin:10px 0 10px;">${escapeHtml(speakingGuide.title)}</h2>
+            <span class="badge badge-amber">${escapeHtml(speakingGuide.source)}</span>
+            <h2 style="font-size:18px;margin:10px 0 10px;color:var(--amber-800);">${escapeHtml(speakingGuide.title)}</h2>
             ${speakingGuide.parts.map(pt => `
-              <div class="card-subtle" style="margin-bottom:10px;">
-                <strong style="color:var(--green-800);">${escapeHtml(pt.part)}</strong>
+              <div class="card-amber" style="margin-bottom:10px;">
+                <strong style="color:var(--amber-800);">${escapeHtml(pt.part)}</strong>
                 <p class="small muted" style="margin:3px 0 6px;">${escapeHtml(pt.desc)}</p>
                 <div class="small"><strong>Mẫu câu Useful Language:</strong></div>
                 <ul class="small" style="margin:4px 0 0;padding-left:18px;">

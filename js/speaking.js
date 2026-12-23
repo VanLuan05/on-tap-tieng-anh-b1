@@ -92,7 +92,7 @@ export function renderSpeakingView(root, ctx) {
       if (partNum === 1) {
         band6Html = `
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
-            <strong style="color:var(--green-800);">Bài nói mẫu Band 6.5–7.0 • Part 1 (Có giải thích &amp; từ nối tự nhiên)</strong>
+            <strong style="color:var(--amber-800);">Bài nói mẫu Band 6.5–7.0 • Part 1 (Có giải thích &amp; từ nối tự nhiên)</strong>
             <button id="s-b6-stop" class="btn btn-xs" type="button">⏹ Dừng giọng đọc</button>
           </div>
           ${(b6Model.part1 || []).map((t, ti) => `
@@ -119,7 +119,7 @@ export function renderSpeakingView(root, ctx) {
         b6SpeechMap.p2 = b6Model.part2 || '';
         band6Html = `
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
-            <strong style="color:var(--green-800);">Bài nói mẫu Band 6.5–7.0 • Part 2 (Lập luận &amp; phản biện 2 lựa chọn còn lại)</strong>
+            <strong style="color:var(--amber-800);">Bài nói mẫu Band 6.5–7.0 • Part 2 (Lập luận &amp; phản biện 2 lựa chọn còn lại)</strong>
             <div class="pill-group">
               <button class="btn btn-xs" data-b6-say="p2" data-rate="0.85" type="button">🔊 Nghe 0.85x</button>
               <button class="btn btn-xs btn-soft" data-b6-say="p2" data-rate="1.0" type="button">🔊 Nghe 1.0x</button>
@@ -132,7 +132,7 @@ export function renderSpeakingView(root, ctx) {
         b6SpeechMap.p3 = b6Model.part3 || '';
         band6Html = `
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
-            <strong style="color:var(--green-800);">Bài nói mẫu Band 6.5–7.0 • Part 3 (Triển khai 3 nhánh + Your own idea + Follow-up)</strong>
+            <strong style="color:var(--amber-800);">Bài nói mẫu Band 6.5–7.0 • Part 3 (Triển khai 3 nhánh + Your own idea + Follow-up)</strong>
             <div class="pill-group">
               <button class="btn btn-xs" data-b6-say="p3" data-rate="0.85" type="button">🔊 Nghe 0.85x</button>
               <button class="btn btn-xs btn-soft" data-b6-say="p3" data-rate="1.0" type="button">🔊 Nghe 1.0x</button>
@@ -291,12 +291,12 @@ export function renderSpeakingView(root, ctx) {
 
           <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;">
             <button id="s-ideas-btn" class="btn btn-sm ${showIdeas ? 'btn-soft' : ''}" type="button">${showIdeas ? 'Ẩn gợi ý ý tưởng' : 'Xem gợi ý & Bài mẫu'}</button>
-            ${sourceMode === 'collections' && b6Model ? `<button id="s-b6-btn" class="btn btn-sm ${showBand6Model ? 'btn-soft' : ''}" type="button">${showBand6Model ? 'Ẩn Bài mẫu 6.5+' : 'Bài mẫu 6.5+ (Có âm thanh)'}</button>` : ''}
-            <button id="s-tpl-btn" class="btn btn-sm ${showTemplates ? 'btn-soft' : ''}" type="button">${showTemplates ? 'Ẩn Useful Language' : 'Khung Useful Language'}</button>
+            ${sourceMode === 'collections' && b6Model ? `<button id="s-b6-btn" class="btn btn-sm ${showBand6Model ? 'btn-amber' : 'btn-soft-amber'}" type="button">${showBand6Model ? 'Ẩn Bài mẫu 6.5+' : 'Bài mẫu 6.5+ (Có âm thanh)'}</button>` : ''}
+            <button id="s-tpl-btn" class="btn btn-sm ${showTemplates ? 'btn-indigo' : 'btn-soft-indigo'}" type="button">${showTemplates ? 'Ẩn Useful Language' : 'Khung Useful Language'}</button>
           </div>
 
           ${showIdeas ? `<div class="card-subtle" style="margin-top:12px;">${ideasHtml}</div>` : ''}
-          ${sourceMode === 'collections' && showBand6Model && b6Model ? `<div class="card-subtle" style="margin-top:12px;border-left:3px solid var(--green-700);">${band6Html}</div>` : ''}
+          ${sourceMode === 'collections' && showBand6Model && b6Model ? `<div class="card-amber" style="margin-top:12px;border-left:3.5px solid var(--amber-600);">${band6Html}</div>` : ''}
           ${showTemplates ? `
             <div class="card-subtle" style="margin-top:12px;">
               <strong style="color:var(--green-800);">${escapeHtml(activeGuide.part)}</strong>

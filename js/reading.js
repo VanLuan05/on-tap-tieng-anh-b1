@@ -85,7 +85,7 @@ export function renderReadingView(root, ctx) {
           <p class="muted small" style="margin:4px 0 0;">5 bộ đề chuẩn (200 câu) & kho bài đọc bổ sung với chia đoạn, câu tô đậm và phân tích dạng câu hỏi.</p>
         </div>
         <div class="pill-group">
-          <span class="badge">Đồng hồ: ${formatTime(timerSec)}</span>
+          <span class="badge badge-blue">Đồng hồ: ${formatTime(timerSec)}</span>
           <button id="r-timer-toggle" class="btn btn-sm" type="button">${timerRunning ? 'Tạm dừng' : 'Bấm giờ 60p'}</button>
           <button id="r-reset-btn" class="btn btn-sm" type="button">Làm lại</button>
         </div>
@@ -110,13 +110,13 @@ export function renderReadingView(root, ctx) {
         <div class="pane-scroll" id="r-passage-pane">
           <div class="section-header" style="margin-bottom:12px;">
             <div>
-              <span class="badge">PASSAGE ${passage.p}</span>
+              <span class="badge badge-indigo">PASSAGE ${passage.p}</span>
               <h2 style="font-size:18px;margin-top:6px;">${escapeHtml(passage.title)}</h2>
             </div>
             <div class="pill-group">
               <button id="r-font-dec" class="btn btn-xs" type="button" title="Giảm cỡ chữ">A-</button>
               <button id="r-font-inc" class="btn btn-xs" type="button" title="Tăng cỡ chữ">A+</button>
-              <button id="r-hl-selection" class="btn btn-xs btn-soft" type="button" title="Bôi đen chữ trong bài rồi nhấn để tô xanh">Tô xanh từ chọn</button>
+              <button id="r-hl-selection" class="btn btn-xs btn-soft-amber" type="button" title="Bôi đen chữ trong bài rồi nhấn để tô vàng">Tô vàng từ chọn</button>
               ${userHighlights.length ? '<button id="r-hl-clear" class="btn btn-xs" type="button">Xóa tô</button>' : ''}
             </div>
           </div>
@@ -151,7 +151,7 @@ export function renderReadingView(root, ctx) {
                 </div>
               </div>
               <div class="pill-group">
-                ${Object.entries(typeStats).map(([tp, st]) => `<span class="badge badge-muted">${escapeHtml(tp)}: ${st.ok}/${st.total}</span>`).join('')}
+                ${Object.entries(typeStats).map(([tp, st]) => `<span class="badge badge-blue">${escapeHtml(tp)}: ${st.ok}/${st.total}</span>`).join('')}
               </div>
             </div>
           ` : ''}

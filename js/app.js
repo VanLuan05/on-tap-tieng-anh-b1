@@ -115,15 +115,15 @@ function renderHomeView(root, ctx) {
   root.innerHTML = `
     <section class="hero-card">
       <div>
-        <span class="badge">Chuẩn VSTEP 6 bậc • Ngưỡng đạt B1: 4.0 – 5.5</span>
+        <span class="badge badge-blue">Chuẩn VSTEP 6 bậc • Ngưỡng đạt B1: 4.0 – 5.5</span>
         <h1>Hệ thống Ôn luyện &amp; Thi thử Tiếng Anh B1</h1>
         <p class="muted" style="margin:0;">
           Đầy đủ 5 bộ đề chuẩn 4 kỹ năng (175 câu Nghe kèm audio gốc &amp; transcript, 200 câu Đọc hiểu, 10 đề Viết kèm bài mẫu, 15 phần Nói có ghi âm &amp; sơ đồ tư duy) cùng phòng thi thử chuẩn quy chế.
         </p>
         <div class="hero-actions">
           <button id="h-start-mock" class="btn btn-primary" type="button">Vào Phòng thi thử ngay →</button>
-          <button id="h-open-boost6" class="btn btn-soft" type="button">Luyện mục tiêu 6+ (B2)</button>
-          <button id="h-open-handbook" class="btn btn-soft" type="button">Xem Quy chế &amp; Chiến thuật</button>
+          <button id="h-open-boost6" class="btn btn-soft-amber" type="button">Luyện mục tiêu 6+ (B2)</button>
+          <button id="h-open-handbook" class="btn btn-soft-blue" type="button">Xem Quy chế &amp; Chiến thuật</button>
         </div>
       </div>
 
@@ -143,22 +143,22 @@ function renderHomeView(root, ctx) {
     </section>
 
     <section class="grid-4" style="margin-bottom:22px;">
-      <div class="card skill-card">
+      <div class="card skill-card skill-card--blue">
         <div>
           <div class="skill-icon">L</div>
-          <h3 style="margin:10px 0 4px;font-size:16px;">Nghe hiểu (Listening)</h3>
+          <h3 style="margin:10px 0 4px;font-size:16px;color:var(--blue-800);">Nghe hiểu (Listening)</h3>
           <p class="small muted" style="margin:0;">5 đề × 35 câu • Audio MP3 gốc • Transcript • Khóa tua chế độ thi.</p>
         </div>
         <div style="display:flex;justify-content:space-between;align-items:center;">
           <span class="small muted">Gần nhất: <strong>${lastL}/10</strong></span>
-          <button class="btn btn-sm btn-soft" data-go="listening" type="button">Luyện Nghe</button>
+          <button class="btn btn-sm btn-soft-blue" data-go="listening" type="button">Luyện Nghe</button>
         </div>
       </div>
 
-      <div class="card skill-card">
+      <div class="card skill-card skill-card--green">
         <div>
           <div class="skill-icon">R</div>
-          <h3 style="margin:10px 0 4px;font-size:16px;">Đọc hiểu (Reading)</h3>
+          <h3 style="margin:10px 0 4px;font-size:16px;color:var(--green-800);">Đọc hiểu (Reading)</h3>
           <p class="small muted" style="margin:0;">5 đề × 40 câu + 5 bài đọc thêm • Tô sáng câu hỏi • 6 dạng bài.</p>
         </div>
         <div style="display:flex;justify-content:space-between;align-items:center;">
@@ -167,36 +167,36 @@ function renderHomeView(root, ctx) {
         </div>
       </div>
 
-      <div class="card skill-card">
+      <div class="card skill-card skill-card--indigo">
         <div>
           <div class="skill-icon">W</div>
-          <h3 style="margin:10px 0 4px;font-size:16px;">Viết (Writing)</h3>
+          <h3 style="margin:10px 0 4px;font-size:16px;color:var(--indigo-800);">Viết (Writing)</h3>
           <p class="small muted" style="margin:0;">Task 1 &amp; Task 2 • Đếm từ &amp; phân tích từ nối • Bài mẫu Band 4–cao.</p>
         </div>
         <div style="display:flex;justify-content:space-between;align-items:center;">
           <span class="small muted">Đã lưu: <strong>${draftCount}</strong> bài</span>
-          <button class="btn btn-sm btn-soft" data-go="writing" type="button">Luyện Viết</button>
+          <button class="btn btn-sm btn-soft-indigo" data-go="writing" type="button">Luyện Viết</button>
         </div>
       </div>
 
-      <div class="card skill-card">
+      <div class="card skill-card skill-card--amber">
         <div>
           <div class="skill-icon">S</div>
-          <h3 style="margin:10px 0 4px;font-size:16px;">Nói (Speaking)</h3>
+          <h3 style="margin:10px 0 4px;font-size:16px;color:var(--amber-800);">Nói (Speaking)</h3>
           <p class="small muted" style="margin:0;">Part 1–2–3 • Sơ đồ tư duy • Ghi âm Micro &amp; nghe lại • Gợi ý ý tưởng.</p>
         </div>
         <div style="display:flex;justify-content:space-between;align-items:center;">
           <span class="small muted">14+ chủ đề</span>
-          <button class="btn btn-sm btn-soft" data-go="speaking" type="button">Luyện Nói</button>
+          <button class="btn btn-sm btn-soft-amber" data-go="speaking" type="button">Luyện Nói</button>
         </div>
       </div>
     </section>
 
-    <section class="card" style="margin-bottom:22px;background:var(--green-50);border-color:var(--green-200);">
+    <section class="card" style="margin-bottom:22px;background:linear-gradient(135deg, var(--amber-50) 0%, #ffffff 100%);border-color:var(--amber-border);">
       <div class="section-header" style="margin-bottom:8px;">
         <div>
-          <span class="badge" style="margin-bottom:6px;">Bứt phá điểm 6.0 – 7.0 (Chuẩn B2)</span>
-          <h2 style="font-size:18px;">Trung tâm Ôn thi Bám sát Đề thật 6+</h2>
+          <span class="badge badge-amber" style="margin-bottom:6px;">Bứt phá điểm 6.0 – 7.0 (Chuẩn B2)</span>
+          <h2 style="font-size:18px;color:var(--amber-800);">Trung tâm Ôn thi Bám sát Đề thật 6+</h2>
           <p class="small muted" style="margin:4px 0 0;">
             Mục tiêu hiện tại: <strong>${targetScore}/10</strong> •
             Từ vựng &amp; Paraphrase đã thuộc: <strong>${masteredVocabCount}/${totalVocabCount}</strong> •
@@ -205,9 +205,9 @@ function renderHomeView(root, ctx) {
           </p>
         </div>
         <div class="pill-group">
-          <button id="h-go-boost6" class="btn btn-sm btn-primary" type="button">Mở Luyện 6+ (B2)</button>
-          <button id="h-go-boost6-reading" class="btn btn-sm" type="button">Luyện câu Reading khó</button>
-          <button id="h-go-boost6-vocab" class="btn btn-sm" type="button">Flashcard Paraphrase</button>
+          <button id="h-go-boost6" class="btn btn-sm btn-amber" type="button">Mở Luyện 6+ (B2)</button>
+          <button id="h-go-boost6-reading" class="btn btn-sm btn-soft-blue" type="button">Luyện câu Reading khó</button>
+          <button id="h-go-boost6-vocab" class="btn btn-sm btn-soft-indigo" type="button">Flashcard Paraphrase</button>
           <button id="h-go-boost6-mistakes" class="btn btn-sm" type="button">Ôn lại câu sai (${wrongCount})</button>
         </div>
       </div>
@@ -230,8 +230,8 @@ function renderHomeView(root, ctx) {
             <div class="card-subtle" style="display:flex;flex-direction:column;justify-content:space-between;gap:10px;">
               <div>
                 <div style="display:flex;justify-content:space-between;align-items:center;">
-                  <strong style="color:var(--green-800);font-size:15.5px;">Bộ đề số ${c.id}</strong>
-                  <span class="badge">Full 4 KN</span>
+                  <strong style="color:var(--indigo-800);font-size:15.5px;">Bộ đề số ${c.id}</strong>
+                  <span class="badge badge-indigo">Full 4 KN</span>
                 </div>
                 <div class="small muted" style="margin-top:6px;">
                   <strong>Đọc:</strong> ${escapeHtml(rTitles.slice(0, 75))}...<br/>
@@ -272,9 +272,9 @@ function renderHomeView(root, ctx) {
           <label class="small">Speaking (0–10):
             <input id="sim-s" type="number" min="0" max="10" step="0.5" value="${simS}" style="width:100%;padding:6px 8px;border:1px solid var(--border-strong);border-radius:6px;" />
           </label>
-          <div class="card-subtle" style="padding:10px;display:flex;flex-direction:column;justify-content:center;">
+          <div class="card-blue" style="padding:10px;display:flex;flex-direction:column;justify-content:center;">
             <span class="small muted">Điểm tổng kết:</span>
-            <strong id="sim-result" style="font-size:20px;color:var(--green-800);">${sim.overall} / 10 — ${escapeHtml(sim.band.label)}</strong>
+            <strong id="sim-result" style="font-size:20px;color:${sim.overall >= 6 ? 'var(--indigo-800)' : (sim.overall >= 4 ? 'var(--green-800)' : 'var(--amber-800)')};">${sim.overall} / 10 — ${escapeHtml(sim.band.label)}</strong>
           </div>
         </div>
         <div id="sim-breakdown" class="small muted">
@@ -302,7 +302,7 @@ function renderHomeView(root, ctx) {
               ${state.stats.wrongQuestions.slice(0, 12).map(w => `
                 <div class="card-subtle" style="padding:10px;">
                   <div style="display:flex;justify-content:space-between;gap:8px;">
-                    <span class="badge badge-muted">${escapeHtml(w.skill)} • Đề ${w.testId} • Câu ${w.q}</span>
+                    <span class="badge badge-amber">${escapeHtml(w.skill)} • Đề ${w.testId} • Câu ${w.q}</span>
                     <span class="small" style="color:var(--danger);">Chọn: ${escapeHtml(w.userAns)}</span>
                   </div>
                   <div class="small" style="margin-top:4px;">${escapeHtml(w.stem)}</div>
@@ -367,7 +367,9 @@ function renderHomeView(root, ctx) {
         simW2 = Math.min(10, Math.max(0, Number(root.querySelector('#sim-w2').value) || 0));
         simS = Math.min(10, Math.max(0, Number(root.querySelector('#sim-s').value) || 0));
         const res = calcSim();
-        root.querySelector('#sim-result').textContent = `${res.overall} / 10 — ${res.band.label}`;
+        const resEl = root.querySelector('#sim-result');
+        resEl.textContent = `${res.overall} / 10 — ${res.band.label}`;
+        resEl.style.color = res.overall >= 6 ? 'var(--indigo-800)' : (res.overall >= 4 ? 'var(--green-800)' : 'var(--amber-800)');
         root.querySelector('#sim-breakdown').textContent = `L: ${res.l} • R: ${res.r} • W: ${res.w} • S: ${res.s}`;
       };
     }

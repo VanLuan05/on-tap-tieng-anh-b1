@@ -243,30 +243,30 @@ export function renderBoost6View(root, ctx) {
             </div>
             <div class="pill-group">
               ${['6.0', '6.5', '7.0'].map(val => `
-                <button class="btn btn-sm ${targetKey === val ? 'btn-primary' : ''}" data-target-score="${val}" type="button">${val} (B2)</button>
+                <button class="btn btn-sm ${targetKey === val ? 'btn-amber' : ''}" data-target-score="${val}" type="button">${val} (B2)</button>
               `).join('')}
             </div>
           </div>
 
           <div class="grid-4" style="gap:8px;margin:10px 0;">
-            <div class="card-subtle" style="padding:10px;">
+            <div class="card-blue" style="padding:10px;border-left:3px solid var(--blue-700);">
               <div class="small muted">Nghe (L)</div>
-              <strong style="color:var(--green-800);">${bm.lRaw}/35 câu</strong>
+              <strong style="color:var(--blue-800);">${bm.lRaw}/35 câu</strong>
               <div class="small muted">≈ ${bm.lScore}/10 ${lastL !== undefined ? `• Hiện: ${lastL}` : ''}</div>
             </div>
-            <div class="card-subtle" style="padding:10px;">
+            <div class="card-subtle" style="padding:10px;border-left:3px solid var(--green-700);">
               <div class="small muted">Đọc (R)</div>
               <strong style="color:var(--green-800);">${bm.rRaw}/40 câu</strong>
               <div class="small muted">≈ ${bm.rScore}/10 ${lastR !== undefined ? `• Hiện: ${lastR}` : ''}</div>
             </div>
-            <div class="card-subtle" style="padding:10px;">
+            <div class="card-indigo" style="padding:10px;border-left:3px solid var(--indigo-700);">
               <div class="small muted">Viết (W)</div>
-              <strong style="color:var(--green-800);">${bm.w}/10</strong>
+              <strong style="color:var(--indigo-800);">${bm.w}/10</strong>
               <div class="small muted">Paraphrase + câu phức</div>
             </div>
-            <div class="card-subtle" style="padding:10px;">
+            <div class="card-amber" style="padding:10px;border-left:3px solid var(--amber-600);">
               <div class="small muted">Nói (S)</div>
-              <strong style="color:var(--green-800);">${bm.s}/10</strong>
+              <strong style="color:var(--amber-800);">${bm.s}/10</strong>
               <div class="small muted">Trôi chảy + Follow-up</div>
             </div>
           </div>
@@ -298,10 +298,10 @@ export function renderBoost6View(root, ctx) {
                   <div>
                     <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
                       <span class="small"><strong>${escapeHtml(tName)}</strong> (${correct}/${total} — ${pct}%)</span>
-                      ${tName !== 'Detail' ? `<button class="btn btn-xs btn-soft" data-jump-type="${escapeHtml(filterTarget)}" type="button">Luyện dạng này</button>` : ''}
+                      ${tName !== 'Detail' ? `<button class="btn btn-xs btn-soft-blue" data-jump-type="${escapeHtml(filterTarget)}" type="button">Luyện dạng này</button>` : ''}
                     </div>
                     <div class="meter-track" style="margin-top:4px;">
-                      <div class="meter-fill" style="width:${pct}%;background:${pct >= 70 ? 'var(--green-700)' : '#d97706'};"></div>
+                      <div class="meter-fill" style="width:${pct}%;background:${pct >= 70 ? 'var(--green-600)' : 'var(--amber-600)'};"></div>
                     </div>
                   </div>
                 `;
@@ -314,7 +314,7 @@ export function renderBoost6View(root, ctx) {
       <div class="card">
         <div class="section-header" style="margin-bottom:10px;">
           <div>
-            <span class="badge ${wrongs.length ? 'badge-warn' : ''}" style="margin-bottom:6px;">
+            <span class="badge ${wrongs.length ? 'badge-amber' : 'badge-indigo'}" style="margin-bottom:6px;">
               ${wrongs.length ? `Chế độ Sửa lỗi chủ động • Còn ${wrongs.length} câu làm sai` : `Gói câu bẫy đề thật (37 câu phân loại 6+)`}
             </span>
             <h2 style="font-size:17px;">${wrongs.length ? 'Làm lại câu bạn từng làm sai' : 'Luyện trước 37 câu bẫy thường gặp để lên 6+'}</h2>
@@ -338,7 +338,7 @@ export function renderBoost6View(root, ctx) {
           return `
             <div class="card-subtle">
               <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
-                <span class="badge">${escapeHtml(curItem.skill)} • Đề ${curItem.testId} • Câu ${curItem.q.q} ${curItem.q.type ? `• ${escapeHtml(curItem.q.type)}` : ''}</span>
+                <span class="badge badge-blue">${escapeHtml(curItem.skill)} • Đề ${curItem.testId} • Câu ${curItem.q.q} ${curItem.q.type ? `• ${escapeHtml(curItem.q.type)}` : ''}</span>
                 ${curItem.fromWrongList && curItem.wrongRecord?.userAns ? `<span class="small" style="color:var(--danger);">Lần trước chọn nhầm: ${escapeHtml(curItem.wrongRecord.userAns)}</span>` : ''}
               </div>
               ${curItem.part?.audio ? `
@@ -356,9 +356,9 @@ export function renderBoost6View(root, ctx) {
                 </details>
               ` : ''}
               ${curItem.q.insertSentence ? `
-                <div class="card" style="padding:10px 12px;margin-bottom:10px;border-left:3px solid var(--green-700);">
+                <div class="insert-box" style="margin-bottom:10px;font-style:normal;">
                   <div class="small muted">Câu cần chèn vào vị trí [A], [B], [C] hoặc [D]:</div>
-                  <div style="font-weight:600;margin-top:4px;">"${escapeHtml(curItem.q.insertSentence)}"</div>
+                  <div style="font-weight:600;margin-top:4px;color:var(--indigo-800);">"${escapeHtml(curItem.q.insertSentence)}"</div>
                 </div>
               ` : ''}
               <p style="font-weight:600;margin:0 0 10px;">${escapeHtml(curItem.q.stem)}</p>
@@ -432,7 +432,7 @@ export function renderBoost6View(root, ctx) {
         <div class="split-pane">
           <div class="pane-scroll">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
-              <span class="badge">Đề ${item.testId} • Passage ${item.passage.p}</span>
+              <span class="badge badge-blue">Đề ${item.testId} • Passage ${item.passage.p}</span>
               <span class="small muted">${escapeHtml(item.passage.title || '')}</span>
             </div>
             <h3 style="margin:0 0 10px;font-size:17px;">${escapeHtml(item.passage.title || `Passage ${item.passage.p}`)}</h3>
@@ -443,7 +443,7 @@ export function renderBoost6View(root, ctx) {
 
           <div class="pane-scroll">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
-              <span class="badge">Câu ${hrIndex + 1} / ${list.length} • Gốc #${item.q.q}</span>
+              <span class="badge badge-indigo">Câu ${hrIndex + 1} / ${list.length} • Gốc #${item.q.q}</span>
               <div class="pill-group">
                 <button id="hr-prev" class="btn btn-xs" type="button" ${hrIndex <= 0 ? 'disabled' : ''}>← Trước</button>
                 <button id="hr-next" class="btn btn-xs" type="button" ${hrIndex >= list.length - 1 ? 'disabled' : ''}>Tiếp →</button>
@@ -452,13 +452,13 @@ export function renderBoost6View(root, ctx) {
 
             <div class="card-subtle" style="margin-bottom:12px;">
               <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-                <span class="badge badge-muted">${escapeHtml(item.q.type || '')}</span>
+                <span class="badge badge-indigo">${escapeHtml(item.q.type || '')}</span>
                 ${checked ? `<span class="badge ${isOk ? '' : 'badge-warn'}">${isOk ? 'Đúng' : `Sai • Đáp án: ${item.q.answer}`}</span>` : ''}
               </div>
               ${item.q.insertSentence ? `
-                <div class="card" style="padding:10px 12px;margin-bottom:10px;border-left:3px solid var(--green-700);">
+                <div class="insert-box" style="margin-bottom:10px;font-style:normal;">
                   <div class="small muted">Câu cần chèn (bấm [A]-[D] bên bài đọc hoặc chọn bên dưới):</div>
-                  <div style="font-weight:600;margin-top:4px;">"${escapeHtml(item.q.insertSentence)}"</div>
+                  <div style="font-weight:600;margin-top:4px;color:var(--indigo-800);">"${escapeHtml(item.q.insertSentence)}"</div>
                 </div>
               ` : ''}
               <p style="font-weight:600;margin:0 0 10px;">${escapeHtml(item.q.stem)}</p>
@@ -551,25 +551,27 @@ export function renderBoost6View(root, ctx) {
         <div class="pill-group">
           ${dictationClips.map((c, idx) => {
             const sc = state.stats.dictationScores?.[c.id];
-            return `<button class="btn btn-xs ${idx === dicIdx ? 'btn-primary' : (sc ? 'btn-soft' : '')}" data-dic-idx="${idx}" type="button">Bài ${idx + 1}${sc ? ` (${sc.correct}/${sc.total})` : ''}</button>`;
+            return `<button class="btn btn-xs ${idx === dicIdx ? 'btn-blue' : (sc ? 'btn-soft-blue' : '')}" data-dic-idx="${idx}" type="button">Bài ${idx + 1}${sc ? ` (${sc.correct}/${sc.total})` : ''}</button>`;
           }).join('')}
         </div>
       </div>
 
       <div class="card">
-        <div class="section-header" style="margin-bottom:10px;">
-          <div>
-            <span class="badge" style="margin-bottom:6px;">Nghe chép chính tả từ khóa • ${clip.blanks.length} chỗ trống</span>
-            <h2 style="font-size:17px;">${escapeHtml(clip.title)}</h2>
-            ${saved ? `<div class="small muted">Điểm cao nhất đã lưu: <strong>${saved.correct}/${saved.total}</strong></div>` : ''}
+        <div class="audio-bar">
+          <div class="section-header" style="margin-bottom:10px;">
+            <div>
+              <span class="badge badge-blue" style="margin-bottom:6px;">Nghe chép chính tả từ khóa • ${clip.blanks.length} chỗ trống</span>
+              <h2 style="font-size:17px;">${escapeHtml(clip.title)}</h2>
+              ${saved ? `<div class="small muted">Điểm cao nhất đã lưu: <strong>${saved.correct}/${saved.total}</strong></div>` : ''}
+            </div>
+            <div class="pill-group">
+              ${[0.85, 1.0, 1.15].map(r => `<button class="btn btn-xs ${dicRate === r ? 'btn-blue' : ''}" data-dic-rate="${r}" type="button">${r}x</button>`).join('')}
+              <button id="dic-rewind" class="btn btn-xs btn-soft-blue" type="button">↺ Tua lại 5s</button>
+            </div>
           </div>
-          <div class="pill-group">
-            ${[0.85, 1.0, 1.15].map(r => `<button class="btn btn-xs ${dicRate === r ? 'btn-primary' : ''}" data-dic-rate="${r}" type="button">${r}x</button>`).join('')}
-            <button id="dic-rewind" class="btn btn-xs btn-soft" type="button">↺ Tua lại 5s</button>
-          </div>
-        </div>
 
-        <audio id="b6-dic-audio" controls src="./${escapeHtml(clip.audio)}" style="width:100%;margin-bottom:14px;"></audio>
+          <audio id="b6-dic-audio" controls src="./${escapeHtml(clip.audio)}" style="width:100%;display:block;"></audio>
+        </div>
 
         <div class="dic-passage">${passageHtml}</div>
 
@@ -582,8 +584,8 @@ export function renderBoost6View(root, ctx) {
         </div>
 
         ${showFull ? `
-          <div class="card-subtle" style="margin-top:12px;">
-            <strong class="small" style="color:var(--green-800);">Transcript đầy đủ &amp; từ khóa:</strong>
+          <div class="card-blue" style="margin-top:12px;">
+            <strong class="small" style="color:var(--blue-800);">Transcript đầy đủ &amp; từ khóa:</strong>
             <p class="small" style="margin:6px 0 6px;line-height:1.65;">${escapeHtml(clip.fullText)}</p>
             <div class="small muted"><strong>Đáp án lần lượt:</strong> ${clip.blanks.map((b, i) => `(${i + 1}) ${escapeHtml(b)}`).join(' • ')}</div>
           </div>
@@ -623,15 +625,15 @@ export function renderBoost6View(root, ctx) {
         ${!card ? '<div class="card"><p class="muted">Bạn đã thuộc toàn bộ thẻ trong bộ lọc này!</p></div>' : `
           <div class="card">
             <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
-              <span class="badge">${escapeHtml(card.category)} • ${escapeHtml(card.source)}</span>
+              <span class="badge ${card.category === 'Từ vựng đề thi thật' ? 'badge-blue' : 'badge-amber'}">${escapeHtml(card.category)} • ${escapeHtml(card.source)}</span>
               <span class="small muted">Thẻ ${cardIdx + 1} / ${filtered.length}</span>
             </div>
 
             <div class="flashcard ${cardFlipped ? 'flipped' : ''}" id="fc-box">
               <div class="flashcard-word">${escapeHtml(card.word)}</div>
               <div style="display:flex;justify-content:center;gap:8px;margin:8px 0 12px;">
-                <button id="fc-say-word" class="btn btn-xs btn-soft" type="button">🔊 Nghe phát âm từ</button>
-                <button id="fc-flip" class="btn btn-xs btn-primary" type="button">${cardFlipped ? 'Ẩn mặt sau' : 'Lật thẻ xem Paraphrase'}</button>
+                <button id="fc-say-word" class="btn btn-xs btn-soft-blue" type="button">🔊 Nghe phát âm từ</button>
+                <button id="fc-flip" class="btn btn-xs btn-indigo" type="button">${cardFlipped ? 'Ẩn mặt sau' : 'Lật thẻ xem Paraphrase'}</button>
               </div>
               ${!cardFlipped ? `
                 <p class="small muted" style="margin:0;">Hãy thử nhớ nghĩa tiếng Việt và từ đồng nghĩa thường xuất hiện trong đề thi trước khi lật thẻ.</p>
@@ -675,11 +677,11 @@ export function renderBoost6View(root, ctx) {
         return `
           <div class="card">
             <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
-              <span class="badge">Câu ${quizIdx + 1} / ${quizItems.length} • ${escapeHtml(qItem.card.source)}</span>
-              <span class="badge badge-muted">Điểm hiện tại: ${quizScore}</span>
+              <span class="badge badge-indigo">Câu ${quizIdx + 1} / ${quizItems.length} • ${escapeHtml(qItem.card.source)}</span>
+              <span class="badge badge-amber">Điểm hiện tại: ${quizScore}</span>
             </div>
             <p class="small muted" style="margin:0 0 4px;">Trong bài thi VSTEP, từ/cụm sau đồng nghĩa (paraphrase) gần nhất với lựa chọn nào?</p>
-            <div style="font-size:20px;font-weight:700;color:var(--green-800);margin-bottom:8px;">"${escapeHtml(qItem.card.word)}"</div>
+            <div style="font-size:20px;font-weight:700;color:var(--indigo-800);margin-bottom:8px;">"${escapeHtml(qItem.card.word)}"</div>
             <p class="small muted" style="margin:0 0 12px;font-style:italic;">Ngữ cảnh: ${escapeHtml(qItem.card.example)}</p>
 
             <div class="grid-2" style="gap:10px;">
@@ -743,15 +745,15 @@ export function renderBoost6View(root, ctx) {
 
           <div class="grid-2" style="gap:12px;">
             ${(wClinicFilter === 'all' || wClinicFilter === 'task1') ? `
-              <div class="card-subtle">
-                <strong style="color:var(--green-800);">Task 1 (Thư thân mật / trang trọng 6+)</strong>
+              <div class="card-blue">
+                <strong style="color:var(--blue-800);">Task 1 (Thư thân mật / trang trọng 6+)</strong>
                 ${(b2Templates.task1 || []).map(grp => `
                   <div style="margin-top:8px;">
                     <div class="small"><strong>${escapeHtml(grp.label)}</strong></div>
                     ${(grp.phrases || []).map(ph => `
-                      <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:4px;background:#fff;padding:6px 8px;border:1px solid var(--border);border-radius:6px;">
+                      <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:4px;background:#fff;padding:6px 8px;border:1px solid var(--blue-border);border-radius:6px;">
                         <span class="small">${escapeHtml(ph)}</span>
-                        <button class="btn btn-xs" data-copy-phrase="${escapeHtml(ph)}" type="button">Copy</button>
+                        <button class="btn btn-xs btn-soft-blue" data-copy-phrase="${escapeHtml(ph)}" type="button">Copy</button>
                       </div>
                     `).join('')}
                   </div>
@@ -759,15 +761,15 @@ export function renderBoost6View(root, ctx) {
               </div>
             ` : ''}
             ${(wClinicFilter === 'all' || wClinicFilter === 'task2') ? `
-              <div class="card-subtle">
-                <strong style="color:var(--green-800);">Task 2 (Essay học thuật 6+)</strong>
+              <div class="card-indigo">
+                <strong style="color:var(--indigo-800);">Task 2 (Essay học thuật 6+)</strong>
                 ${(b2Templates.task2 || []).map(grp => `
                   <div style="margin-top:8px;">
                     <div class="small"><strong>${escapeHtml(grp.label)}</strong></div>
                     ${(grp.phrases || []).map(ph => `
-                      <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:4px;background:#fff;padding:6px 8px;border:1px solid var(--border);border-radius:6px;">
+                      <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:4px;background:#fff;padding:6px 8px;border:1px solid var(--indigo-border);border-radius:6px;">
                         <span class="small">${escapeHtml(ph)}</span>
-                        <button class="btn btn-xs" data-copy-phrase="${escapeHtml(ph)}" type="button">Copy</button>
+                        <button class="btn btn-xs btn-soft-indigo" data-copy-phrase="${escapeHtml(ph)}" type="button">Copy</button>
                       </div>
                     `).join('')}
                   </div>
@@ -804,7 +806,7 @@ export function renderBoost6View(root, ctx) {
                   </div>
 
                   ${revealed ? `
-                    <div class="explain-box" style="margin-top:10px;">
+                    <div class="card-subtle" style="margin-top:10px;border-left:3.5px solid var(--green-700);background:var(--green-50);">
                       <div style="color:var(--green-800);font-weight:700;">Câu nâng cấp (Band 6.5+):</div>
                       <div style="margin-top:4px;font-weight:500;">${escapeHtml(c.upgraded)}</div>
                       <ul class="small muted" style="margin:6px 0 0;padding-left:18px;">
@@ -938,7 +940,7 @@ export function renderBoost6View(root, ctx) {
     root.innerHTML = `
       <div class="section-header" style="margin-bottom:14px;">
         <div>
-          <span class="badge" style="margin-bottom:6px;">Lộ trình VSTEP 6+ (Chuẩn B2: 6.0 – 8.0)</span>
+          <span class="badge badge-amber" style="margin-bottom:6px;">Lộ trình VSTEP 6+ (Chuẩn B2: 6.0 – 8.0)</span>
           <h1>Trung tâm Luyện thi Bứt phá 6+</h1>
           <p class="small muted" style="margin:3px 0 0;">Tổng hợp toàn bộ câu bẫy Reading, chép chính tả audio thật, Paraphrase 6+, nâng cấp câu Writing và Speaking mẫu có âm thanh.</p>
         </div>
